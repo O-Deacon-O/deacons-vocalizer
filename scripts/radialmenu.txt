@@ -424,7 +424,7 @@
 		"NorthEast"
 		{
 			"command"	"vocalize C5M1_intro002"
-			"text"		"Thanks Virgil (2)"
+			"text"		"Thanks, Virgil (2)"
 		}
 		"East"
 		{
@@ -727,8 +727,8 @@
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize c7m1_saferoom10a"
-			"text"		"Sure, Whatever"
+			"command"	"vocalize c7m3_saferoom016c"
+			"text"		"Lotion"
 		}
 		"East"
 		{
@@ -737,8 +737,8 @@
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize TakeShotgunGroovyZoey"
-			"text"		"Groovy"
+			"command"	"vocalize C7M3_saferoom006c"
+			"text"		"No More"
 		}
 		"South"
 		{
@@ -747,8 +747,8 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize CrashFinaleGenerator2Speak"
-			"text"		"Generator"
+			"command"	"vocalize CrashCourseR11"
+			"text"		"Lasagna"
 		}
 		"West"
 		{
@@ -772,8 +772,8 @@
 		}
 		"North"
 		{
-			"command"	"vocalize CrashCourseB01"
-			"text"		"Canada"
+			"command"	"vocalize C6M1Intro_17c" 
+			"text"		"Good Luck"
 		}
 		"NorthEast"
 		{
@@ -788,12 +788,12 @@
 		"SouthEast"
 		{
 			"command"	"vocalize C6M1Intro_11b" 
-			"text"		"Sorry Man"
+			"text"		"Sorry, Man"
 		}
 		"South"
 		{
-			"command"	"vocalize C6M1Intro_17c" 
-			"text"		"Sorry"
+			"command"	"vocalize c6m3_outroL4D103a"
+			"text"		"Hard Enough"
 		}
 		"SouthWest"
 		{
@@ -802,13 +802,13 @@
 		}
 		"West"
 		{
-			"command"	"vocalize CrashCourseR01"
-			"text"		"Birds"
+			"command"	"vocalize C6M1Intro_23c"
+			"text"		"Uhh"
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize CrashCourseR03"
-			"text"		"Zombie"
+			"command"	"vocalize C6M1Intro_15d"
+			"text"		"Shoot You"
 		}
 	}
 
@@ -822,8 +822,8 @@
 		}
 		"North"
 		{
-			"command"	"vocalize ConceptBlock620"
-			"text"		"Optimist"
+			"command"	"vocalize TakeShotgunGroovyZoey"
+			"text"		"Groovy"
 		}
 		"NorthEast"
 		{
@@ -832,13 +832,13 @@
 		}
 		"East"
 		{
-			"command"	"vocalize C7M1_saferoom18"
-			"text"		"Island"
+			"command"	"vocalize C7M2_saferoom05b"
+			"text"		"Because"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize CrashCourseR11"
-			"text"		"Lasagna"
+			"command"	"vocalize c6m3_outroL4D104a"
+			"text"		"Still Have Francis"
 		}
 		"South"
 		{
@@ -847,8 +847,8 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize C7M3_saferoom006c"
-			"text"		"No More"
+			"command"	"vocalize c6m3_outroL4D109a"
+			"text"		"Sure You Are"
 		}
 		"West"
 		{
@@ -882,18 +882,18 @@
 		}
 		"East"
 		{
-			"command"	"vocalize C7M2_saferoom05b"
-			"text"		"Because"
+			"command"	"vocalize C7M1_saferoom18"
+			"text"		"Island"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize c6m3_outroL4D104a"
-			"text"		"Still Have Francis"
+			"command"	"vocalize ConceptBlock620"
+			"text"		"Optimist"
 		}
 		"South"
 		{
-			"command"	"vocalize c6m3_outroL4D105a"
-			"text"		"Mall"
+			"command"	"vocalize C7M1_saferoom11"
+			"text"		"Dead People"
 		}
 		"SouthWest"
 		{
@@ -907,8 +907,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize C6M1Intro_15d"
-			"text"		"Shoot You"
+			"command"	"vocalize c7m1_saferoom10a"
+			"text"		"Don't Care"
 		}
 	}
 
@@ -922,8 +922,8 @@
 		}
 		"North"
 		{
-			"command"	"vocalize IntroCrashR09"
-			"text"		"Seconded"
+			"command"	"vocalize CrashCourseB01"
+			"text"		"Canada"
 		}
 		"NorthEast"
 		{
@@ -932,8 +932,8 @@
 		}
 		"East"
 		{
-			"command"	"vocalize c7m3_saferoom016c"
-			"text"		"Lotion"
+			"command"	"vocalize CrashCourseR03"
+			"text"		"Zombie"
 		}
 		"SouthEast"
 		{
@@ -942,13 +942,13 @@
 		}
 		"South"
 		{
-			"command"	"vocalize C7M3_saferoom005" 
-			"text"		"Movies"
+			"command"	"vocalize IntroCrashR09" 
+			"text"		"Seconded"
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize c6m3_outroL4D103a"
-			"text"		"Hard Enough"
+			"command"	"vocalize C7M3_saferoom005"
+			"text"		"Movies"
 		}
 		"West"
 		{
@@ -972,8 +972,8 @@
 		}
 		"North"
 		{
-			"command"	"vocalize C7M1_saferoom11"
-			"text"		"Dead People"
+			"command"	"vocalize c6m3_outroL4D105a"
+			"text"		"Mall"
 		}
 		"NorthEast"
 		{
@@ -997,18 +997,18 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize C6M1Intro_23c"
-			"text"		"Uh"
+			"command"	"vocalize ConceptBlock657"
+			"text"		"Louis"
 		}
 		"West"
 		{
-			"command"	"vocalize c6m3_outroL4D109a"
-			"text"		"Sure You Are"
+			"command"	"vocalize CrashFinaleGenerator2Speak"
+			"text"		"Generator"
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize ConceptBlock657"
-			"text"		"Louis"
+			"command"	"vocalize CrashCourseR01"
+			"text"		"Birds"
 		}
 	}
 
@@ -1181,18 +1181,18 @@
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize IntroCrashR18"
-			"text"		"Gambling"
+			"command"	"vocalize ConceptBlock558"
+			"text"		"Old Man"
 		}
 		"East"
 		{
-			"command"	"vocalize C6M1Intro_10c"
-			"text"		"You"
+			"command"	"vocalize IntroCrashR18"
+			"text"		"Money"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize CrashCourseR09"
-			"text"		"Die"
+			"command"	"vocalize c7m3_saferoom006a" 
+			"text"		"No More"
 		}
 		"South"
 		{
@@ -1200,9 +1200,9 @@
 			"text"		"I'm Cuming"
 		}
 		"SouthWest"
-		{
-			"command"	"vocalize CrashFinaleGenerator2Speak" 
-			"text"		"Generator"
+		{	
+			"command"	"vocalize CrashCourseR11"
+			"text"		"Lasagna"
 		}
 		"West"
 		{
@@ -1281,8 +1281,8 @@
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize ConceptBlock558"
-			"text"		"Old Man"
+			"command"	"vocalize C7M3_saferoom004b" 
+			"text"		"Nerd"
 		}
 		"East"
 		{
@@ -1291,8 +1291,8 @@
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize ConceptBlock637"
-			"text"		"Pretty Mouth"
+			"command"	"vocalize C7M1_saferoom13"
+			"text"		"Bill's Tears"
 		}
 		"South"
 		{
@@ -1301,8 +1301,8 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize ConceptBlock635"
-			"text"		"Bright Side"
+			"command"	"vocalize c7m1_saferoom16"
+			"text"		"Bill's Plan"
 		}
 		"West"
 		{
@@ -1311,8 +1311,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize airport04_08a"
-			"text"		"I said"
+			"command"	"vocalize C7M1_saferoom21"
+			"text"		"Captain"
 		}
 	}
 
@@ -1376,8 +1376,8 @@
 		}
 		"North"
 		{
-			"command"	"vocalize C7M1_saferoom21" 
-			"text"		"Captain"
+			"command"	"vocalize airport04_08a" 
+			"text"		"I said"
 		}
 		"NorthEast"
 		{
@@ -1386,8 +1386,8 @@
 		}
 		"East"
 		{
-			"command"	"vocalize C7M1_saferoom13" 
-			"text"		"Bill's Tears"
+			"command"	"vocalize ConceptBlock637" 
+			"text"		"Pretty Mouth"
 		}
 		"SouthEast"
 		{
@@ -1406,8 +1406,8 @@
 		}
 		"West"
 		{
-			"command"	"vocalize c7m1_saferoom16"
-			"text"		"Bill's Plan"
+			"command"	"vocalize ConceptBlock635"
+			"text"		"Bright Side"
 		}
 		"NorthWest"
 		{
@@ -1431,13 +1431,13 @@
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize C7M3_saferoom004b" 
-			"text"		"Nerd"
+			"command"	"vocalize C7M3_saferoom001"
+			"text"		"Deserted Island"
 		}
 		"East"
 		{
-			"command"	"vocalize CrashCourseR11"
-			"text"		"Lasagna"
+			"command"	"vocalize CrashCourseR09"
+			"text"		"Die"
 		}
 		"SouthEast"
 		{
@@ -1461,8 +1461,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize C7M3_saferoom001"
-			"text"		"Deserted Island"
+			"command"	"vocalize C6M1Intro_10c"
+			"text"		"I'll Help You"
 		}
 	}
 
@@ -1640,13 +1640,13 @@
 		}
 		"East"
 		{
-			"command"	"vocalize InfoRemc7m1_pretank02"
-			"text"		"Me"
+			"command"	"vocalize c7m3_saferoom014a" 
+			"text"		"Hater"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize c7m1_saferoom25"
-			"text"		"Meet"
+			"command"	"vocalize C7M3_saferoom006b"
+			"text"		"No More"
 		}
 		"South"
 		{
@@ -1655,8 +1655,8 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize C7M3_saferoom003a"
-			"text"		"How Old"
+			"command"	"vocalize c7m1_saferoom25"
+			"text"		"Meet"
 		}
 		"West"
 		{
@@ -1680,58 +1680,8 @@
 		}
 		"North"
 		{
-			"command"	"vocalize CrashCourseB01"
-			"text"		"Canada"
-		}
-		"NorthEast"
-		{
-			"command"	"vocalize C7M3_saferoom004"
-			"text"		"Firewall"
-		}
-		"East"
-		{
-			"command"	"vocalize c7m3_saferoom004a"
-			"text"		"Get it"
-		}
-		"SouthEast"
-		{
-			"command"	"vocalize C7M3_saferoom017g" 
-			"text"		"Punk Island"
-		}
-		"South"
-		{
-			"command"	"vocalize c6m3_outroL4D102a"
-			"text"		"Normal People"
-		}
-		"SouthWest"
-		{
-			"command"	"vocalize IntroCrashR24"
-			"text"		"Parade"
-		}
-		"West"
-		{
-			"command"	"vocalize CrashCourseR04"
-			"text"		"Read"
-		}
-		"NorthWest"
-		{
 			"command"	"vocalize c6m3_outroL4D106a"
 			"text"		"Go Ellis"
-		}
-	}
-
-	//--------------------------------------------------------------
-	"L3,Survivor,Alive"
-	{
-		"Center"
-		{
-			"command"	"vocalize TakeShotgunGroovyLouis"
-			"text"		"Giggle"
-		}
-		"North"
-		{
-			"command"	"vocalize C7M2_saferoom02"
-			"text"		"Taki"
 		}
 		"NorthEast"
 		{
@@ -1745,23 +1695,73 @@
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize IntroCrashR22"
-			"text"		"Hate Flying"
+			"command"	"vocalize C7M3_saferoom017g" 
+			"text"		"Punk Island"
 		}
 		"South"
 		{
-			"command"	"vocalize C7M2_saferoom02d"
-			"text"		"Bill-San"
+			"command"	"vocalize c6m3_outroL4D102a"
+			"text"		"Normal People"
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize C7M3_saferoom006b"
-			"text"		"No More"
+			"command"	"vocalize C7M3_saferoom003a"
+			"text"		"How Old"
 		}
 		"West"
 		{
 			"command"	"vocalize C7M3_saferoom015a"
 			"text"		"Good Feeling"
+		}
+		"NorthWest"
+		{
+			"command"	"vocalize C7M1_saferoom24"
+			"text"		"Cardio"
+		}
+	}
+
+	//--------------------------------------------------------------
+	"L3,Survivor,Alive"
+	{
+		"Center"
+		{
+			"command"	"vocalize TakeShotgunGroovyLouis"
+			"text"		"Giggle"
+		}
+		"North"
+		{
+			"command"	"vocalize SmallTown02_path01b"
+			"text"		"Story"
+		}
+		"NorthEast"
+		{
+			"command"	"vocalize C7M3_saferoom004"
+			"text"		"Firewall"
+		}
+		"East"
+		{
+			"command"	"vocalize c7m3_saferoom004a"
+			"text"		"Get it"
+		}
+		"SouthEast"
+		{
+			"command"	"vocalize C7M3_saferoom016d"
+			"text"		"Skin"
+		}
+		"South"
+		{
+			"command"	"vocalize C7M3_saferoom016b"
+			"text"		"Good Mood"
+		}
+		"SouthWest"
+		{
+			"command"	"vocalize IntroCrashR24"
+			"text"		"Parade"
+		}
+		"West"
+		{
+			"command"	"vocalize CrashCourseR04"
+			"text"		"Read"
 		}
 		"NorthWest"
 		{
@@ -1780,8 +1780,8 @@
 		}
 		"North"
 		{
-			"command"	"vocalize SmallTown02_path01b"
-			"text"		"Story"
+			"command"	"vocalize C7M2_saferoom02"
+			"text"		"Taki"
 		}
 		"NorthEast"
 		{
@@ -1790,18 +1790,18 @@
 		}
 		"East"
 		{
-			"command"	"vocalize C7M3_saferoom016d"
-			"text"		"Skin"
+			"command"	"vocalize IntroCrashR22"
+			"text"		"Hate Flying"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize hospital04_path02a"
-			"text"		"Stairs"
+			"command"	"vocalize Smalltown04_Path07A"
+			"text"		"Nice Town"
 		}
 		"South"
 		{
-			"command"	"vocalize C7M3_saferoom016b"
-			"text"		"Good Mood"
+			"command"	"vocalize C7M2_saferoom02d"
+			"text"		"Bill-San"
 		}
 		"SouthWest"
 		{
@@ -1810,8 +1810,8 @@
 		}
 		"West"
 		{
-			"command"	"vocalize C7M1_saferoom05a"
-			"text"		"She's Mad"
+			"command"	"vocalize C7M1_saferoom21"
+			"text"		"Hate Boats"
 		}
 		"NorthWest"
 		{
@@ -1830,8 +1830,8 @@
 		}
 		"North"
 		{
-			"command"	"vocalize C7M1_saferoom21"
-			"text"		"Hate Boats"
+			"command"	"vocalize CrashCourseB01"
+			"text"		"Canada"
 		}
 		"NorthEast"
 		{
@@ -1865,8 +1865,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize C7M1_saferoom24"
-			"text"		"Cardio"
+			"command"	"vocalize C7M1_saferoom05a"
+			"text"		"She's Mad"
 		}
 	}
 
@@ -1875,13 +1875,13 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize C7M1_saferoom15c"
-			"text"		"Thanks"
+			"command"	"vocalize InfoRemc7m1_pretank02"
+			"text"		"Me"
 		}
 		"North"
 		{
-			"command"	"vocalize ConceptBlock640"
-			"text"		"Affirmative"
+			"command"	"vocalize C7M1_saferoom15c"
+			"text"		"Thanks, Man"
 		}
 		"NorthEast"
 		{
@@ -1890,13 +1890,13 @@
 		}
 		"East"
 		{
-			"command"	"vocalize IntroCrashR37"
-			"text"		"No Witch"
+			"command"	"vocalize hospital04_path02a"
+			"text"		"Stairs"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize Smalltown04_Path07A"
-			"text"		"Nice Town"
+			"command"	"vocalize IntroCrashR37"
+			"text"		"No Witch"
 		}
 		"South"
 		{
@@ -1915,8 +1915,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize c7m3_saferoom014a" 
-			"text"		"H8r"
+			"command"	"vocalize ConceptBlock640"
+			"text"		"Talkin' About"
 		}
 	}
 
@@ -2139,8 +2139,8 @@
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize InfoReminfo_carnotboat"
-			"text"		"Car"
+			"command"	"vocalize ConceptBlock608"
+			"text"		"Tease"
 		}
 		"East"
 		{
@@ -2159,13 +2159,13 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize C7M1_saferoom13a"
-			"text"		"Cry"
+			"command"	"vocalize C7M1_saferoom24a"
+			"text"		"Nut"
 		}
 		"West"
 		{
-			"command"	"vocalize ConceptBlock608"
-			"text"		"Tease"
+			"command"	"vocalize InfoReminfo_carnotboat"
+			"text"		"Car"
 		}
 		"NorthWest"
 		{
@@ -2184,8 +2184,8 @@
 		}
 		"North"
 		{
-			"command"	"vocalize C7M1_saferoom25a"
-			"text"		"Out Here"
+			"command"	"vocalize C7M1_saferoom12b"
+			"text"		"Move Out"
 		}
 		"NorthEast"
 		{
@@ -2194,8 +2194,8 @@
 		}
 		"East"
 		{
-			"command"	"vocalize airport04_08c"
-			"text"		"Christ"
+			"command"	"vocalize C7M2_saferoom05b"
+			"text"		"Idea"
 		}
 		"SouthEast"
 		{
@@ -2204,8 +2204,8 @@
 		}
 		"South"
 		{
-			"command"	"vocalize C7M1_saferoom22"
-			"text"		"Do You Good"
+			"command"	"vocalize InfoReminfo_trailerboatruck"
+			"text"		"Cut Horseshit"
 		}
 		"SouthWest"
 		{
@@ -2214,8 +2214,8 @@
 		}
 		"West"
 		{
-			"command"	"vocalize C7M1_saferoom24a"
-			"text"		"Health Nut"
+			"command"	"vocalize C7M1_saferoom13a"
+			"text"		"Cry"
 		}
 		"NorthWest"
 		{
@@ -2244,13 +2244,13 @@
 		}
 		"East"
 		{
-			"command"	"vocalize hospital04_path01a"
-			"text"		"Smell"
+			"command"	"vocalize C7M1_saferoom22"
+			"text"		"Do You Good"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize InfoReminfo_trailerboatruck"
-			"text"		"Cut Horseshit"
+			"command"	"vocalize C7M1_saferoom25a"
+			"text"		"Out Here"
 		}
 		"South"
 		{
@@ -2259,8 +2259,8 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize C7M1_saferoom12b"
-			"text"		"Move Out"
+			"command"	"vocalize hospital04_path01a"
+			"text"		"Smelled Worse"
 		}
 		"West"
 		{
@@ -2294,8 +2294,8 @@
 		}
 		"East"
 		{
-			"command"	"vocalize C7M2_saferoom05b"
-			"text"		"Idea"
+			"command"	"vocalize airport04_08c"
+			"text"		"Christ"
 		}
 		"SouthEast"
 		{
@@ -2659,7 +2659,7 @@
 		"South"
 		{
 			"command"	"vocalize HistoricTour02b" 
-			"text"		"Thanks Coach"
+			"text"		"Thanks, Coach"
 		}
 		"SouthWest"
 		{
@@ -3052,8 +3052,8 @@
 		}
 		"East"
 		{
-			"command"	"vocalize C5M2Horse001"
-			"text"		"Nice Ellis"
+			"command"	"vocalize DLC1_C6M2_SafeRoomConvo11b"
+			"text"		"League"
 		}
 		"SouthEast"
 		{
@@ -3202,8 +3202,8 @@
 		}
 		"East"
 		{
-			"command"	"vocalize DLC1_C6M2_SafeRoomConvo11b"
-			"text"		"League"
+			"command"	"vocalize C5M2Horse001"
+			"text"		"Nice Ellis"
 		}
 		"SouthEast"
 		{
@@ -3627,7 +3627,7 @@
 		"West"
 		{
 			"command"	"vocalize C2M4Gate003"
-			"text"		"Ellis Rock"
+			"text"		"Rock"
 		}
 		"NorthWest"
 		{
