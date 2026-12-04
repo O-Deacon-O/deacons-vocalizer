@@ -568,23 +568,23 @@
 		}
 		"North"
 		{
-			"command"	"vocalize iMT_PlayerReloading"
-			"text"		"Reloading (L)"
-		}
-		"NorthEast"
-		{
 			"command"	"vocalize iMT_PlayerGetToVehicleChopper"
 			"text"		"Chopper (L)"
 		}
-		"East"
-		{
-			"command"	"vocalize iMT_PlayerGetToVehicleBoat"
-			"text"		"Boat (L)"
-		}
-		"SouthEast"
+		"NorthEast"
 		{
 			"command"	"vocalize iMT_PlayerGetToVehicleWheels"
 			"text"		"Wheels (L)"
+		}
+		"East"
+		{
+			"command"	"vocalize PlayerLockTheDoorCheckPoint" 
+			"text"		"Door"
+		}
+		"SouthEast"
+		{
+			"command"	"vocalize iMT_PlayerReloading"
+			"text"		"Reloading (L)"
 		}
 		"South"
 		{
@@ -598,13 +598,13 @@
 		}
 		"West"
 		{
-			"command"	"vocalize PlayerLockTheDoorCheckPoint" 
-			"text"		"Door"
+			"command"	"vocalize iMT_PlayerNearExit"
+			"text"		"Safe (L)"
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize iMT_PlayerNearExit"
-			"text"		"Safe (L)"
+			"command"	"vocalize iMT_PlayerGetToVehicleBoat"
+			"text"		"Boat (L)"
 		}
 	}
 
@@ -623,18 +623,18 @@
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize iMT_ChopperPilot"
-			"text"		"Chopper pilot (L)"
+			"command"	"vocalize iMT_PlanePilot"
+			"text"		"Plane Pilot (L)"
 		}
 		"East"
 		{
-			"command"	"vocalize iMT_Whitaker"
-			"text"		"Whitaker (L)"
+			"command"	"vocalize iMT_Rescue9"
+			"text"		"Military (L)"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize iMT_PlanePilot"
-			"text"		"Plane pilot (L)"
+			"command"	"vocalize iMT_Whitaker"
+			"text"		"Whitaker (L)"
 		}
 		"South"
 		{
@@ -643,8 +643,8 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize iMT_Rescue9"
-			"text"		"Military (L)"
+			"command"	"vocalize iMT_ChurchGuy"
+			"text"		"Church Guy (L)"
 		}
 		"West"
 		{
@@ -653,8 +653,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize iMT_ChurchGuy"
-			"text"		"Church guy (L)"
+			"command"	"vocalize iMT_ChopperPilot"
+			"text"		"Chopper Pilot (L)"
 		}
 	}
 
@@ -1017,48 +1017,48 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize iMT_Yoink"
-			"text"		"Yoink (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"North"
 		{
-			"command"	"vocalize iMT_NervousHumming"
-			"text"		"Humming (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize iMT_MyBuddyEllis"
-			"text"		"Buddy Ellis (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"East"
 		{
-			"command"	"vocalize iMT_GodDamnYou"
-			"text"		"Maniacs (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize iMT_SoylentGreen"
-			"text"		"Soylent Green (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"South"
 		{
-			"command"	"vocalize iMT_PilotLicense"
-			"text"		"License (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize iMT_Chickenshits"
-			"text"		"Chickenshits (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"West"
 		{
-			"command"	"vocalize iMT_ProclaimLiberty"
-			"text"		"Liberty (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize iMT_SexyBrunette"
-			"text"		"Sexy Brunette (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 	}
 
@@ -1471,48 +1471,48 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize iMT_Hero"
-			"text"		"Hero (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"North"
 		{
-			"command"	"vocalize iMT_Sailboat"
-			"text"		"Sailboat (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize iMT_FrozenBeard"
-			"text"		"Frozen (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"East"
 		{
-			"command"	"vocalize iMT_Hersch"
-			"text"		"Hersch (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize iMT_NotDriving"
-			"text"		"Not Driving (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"South"
 		{
-			"command"	"vocalize iMT_Waterworks"
-			"text"		"Waterworks (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"SouthWest"
-		{ 
-			"command"	"vocalize iMT_Shit"
-			"text"		"Some Shit (L)"
+		{
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"West"
 		{
-			"command"	"vocalize iMT_Predict"
-			"text"		"Predict (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize iMT_HateHat"
-			"text"		"Hat (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 	}
 
@@ -1925,48 +1925,48 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize iMT_Belch"
-			"text"		"Belch (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"North"
 		{
-			"command"	"vocalize iMT_RifleRange"
-			"text"		"Rifle Range (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize iMT_WallStreet"
-			"text"		"Wall Street (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"East"
 		{
-			"command"	"vocalize iMT_IT"
-			"text"		"I.T. (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize iMT_Farting"
-			"text"		"Farting (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"South"
 		{
-			"command"	"vocalize iMT_TeamBuilding"
-			"text"		"Team Building (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize iMT_Gross"
-			"text"		"Gross (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"West"
 		{
-			"command"	"vocalize iMT_BackToNormal"
-			"text"		"Jobs (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize iMT_CubScouts"
-			"text"		"Cub Scouts (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 	}
 
@@ -2379,48 +2379,48 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize iMT_MaryJosef"
-			"text"		"Jesus (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"North"
 		{
-			"command"	"vocalize iMT_GoodRun"
-			"text"		"Good Run (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize iMT_Beautiful"
-			"text"		"Beautiful (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"East"
 		{
-			"command"	"vocalize iMT_Stink"
-			"text"		"Stink (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize iMT_Hallelujah"
-			"text"		"Hallelujah (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"South"
 		{
-			"command"	"vocalize iMT_GoodEnough"
-			"text"		"Good Enough (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize iMT_Idiot"
-			"text"		"Being Idiot (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"West"
 		{
-			"command"	"vocalize iMT_Home"
-			"text"		"Home (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize iMT_Family"
-			"text"		"Family (L)"
+			"command"	"vocalize "
+			"text"		"Blank"
 		}
 	}
 
