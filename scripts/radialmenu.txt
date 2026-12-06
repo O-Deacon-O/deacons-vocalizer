@@ -24,12 +24,12 @@
 		"NorthEast"
 		{
 			"command"	"vocalize PlayerFollowMe"
-			"text"		"Follow"
+			"text"		"Follow Me"
 		}
 		"East"
 		{
 			"command"	"vocalize PlayerHurryUp"
-			"text"		"Chop Chop"
+			"text"		"Hurry"
 		}
 		"SouthEast"
 		{
@@ -942,8 +942,8 @@
 		}
 		"South"
 		{
-			"command"	"vocalize IntroCrashR09" 
-			"text"		"Seconded"
+			"command"	"vocalize CrashFinaleGenerator2Speak"
+			"text"		"Generator"
 		}
 		"SouthWest"
 		{
@@ -1002,8 +1002,8 @@
 		}
 		"West"
 		{
-			"command"	"vocalize CrashFinaleGenerator2Speak"
-			"text"		"Generator"
+			"command"	"vocalize C7M1_saferoom20a"
+			"text"		"Be Sure"
 		}
 		"NorthWest"
 		{
@@ -1017,48 +1017,48 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize HowitzerFiredResponse"
+			"text"		"YEAH"
 		}
 		"North"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize C7M2CrowsFlySpeak"
+			"text"		"Stupid Birds"
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize CrashFinaleTruckResp02"
+			"text"		"Want Truck"
 		}
 		"East"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize IntroCrashR09" 
+			"text"		"Seconded"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize c7m3_saferoom016"
+			"text"		"Spirit"
 		}
 		"South"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize C7M3_saferoom004b"
+			"text"		"Boo"
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize C14M2NoteLighthouse2"
+			"text"		"Bad Feeling"
 		}
 		"West"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize C14M2PowerOutAgainSpeak"
+			"text"		"Not Again"
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize RiversideIsDeadPlan"
+			"text"		"Let's Do It"
 		}
 	}
 
@@ -1226,8 +1226,8 @@
 		}
 		"North"
 		{
-			"command"	"vocalize C6M1Intro_05d"
-			"text"		"No Ma'am"
+			"command"	"vocalize C6M1Intro_14b"
+			"text"		"You Four"
 		}
 		"NorthEast"
 		{
@@ -1241,8 +1241,8 @@
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize C6M1Intro_14b"
-			"text"		"You Four"
+			"command"	"vocalize C6M1Intro_05d"
+			"text"		"No Ma'am"
 		}
 		"South"
 		{
@@ -1261,8 +1261,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize C6M1Intro_07a" 
-			"text"		"Bridge Cops"
+			"command"	"vocalize C6M1Intro_20e"
+			"text"		"Vampires"
 		}
 	}
 
@@ -1326,8 +1326,8 @@
 		}
 		"North"
 		{
-			"command"	"vocalize hospital04_path04a" 
-			"text"		"Elevator"
+			"command"	"vocalize IntroCrashR08"
+			"text"		"Hate Helicopters"
 		}
 		"NorthEast"
 		{
@@ -1346,8 +1346,8 @@
 		}
 		"South"
 		{
-			"command"	"vocalize IntroCrashR08"
-			"text"		"Hate Helicopters"
+			"command"	"vocalize ConceptBlock709"
+			"text"		"Hate Everything"
 		}
 		"SouthWest"
 		{
@@ -1396,8 +1396,8 @@
 		}
 		"South"
 		{
-			"command"	"vocalize InfoRemc7m1_pretank03" 
-			"text"		"Fine With Me"
+			"command"	"vocalize CrashFinaleGenerator2Speak"
+			"text"		"Generator"
 		}
 		"SouthWest"
 		{
@@ -1471,48 +1471,48 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize IntroCrashR16"
+			"text"		"I Thought"
 		}
 		"North"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize C7M1_saferoom01"
+			"text"		"The Keys"
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize C6M1Intro_07a" 
+			"text"		"Bridge Cops"
 		}
 		"East"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize C6M1Intro_06c"
+			"text"		"Uhh Yeah"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize hospital04_path04a" 
+			"text"		"Elevator"
 		}
 		"South"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize C7M3_saferoom017a"
+			"text"		"Insulaphobia"
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize C7M2CrowsFlySpeak"
+			"text"		"Stupid Birds"
 		}
 		"West"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize InfoRemc7m1_pretank03" 
+			"text"		"Fine With Me"
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize c7m3_saferoom015"
+			"text"		"Kill Us"
 		}
 	}
 
@@ -1705,8 +1705,8 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize c7m1_saferoom25"
-			"text"		"Meet Someone"
+			"command"	"vocalize C7M1_saferoom24"
+			"text"		"Cardio"
 		}
 		"West"
 		{
@@ -1715,8 +1715,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize C7M1_saferoom24"
-			"text"		"Cardio"
+			"command"	"vocalize VampiresBeata"
+			"text"		"Vampires"
 		}
 	}
 
@@ -1746,7 +1746,7 @@
 		"SouthEast"
 		{
 			"command"	"vocalize C7M3_saferoom016d"
-			"text"		"Skin"
+			"text"		"Pretty Dress"
 		}
 		"South"
 		{
@@ -1850,8 +1850,8 @@
 		}
 		"South"
 		{
-			"command"	"vocalize c7m1_saferoom03a"
-			"text"		"Why Is That"
+			"command"	"vocalize CrashFinaleGenerator2Speak"
+			"text"		"Generator"
 		}
 		"SouthWest"
 		{
@@ -1885,8 +1885,8 @@
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize IntroCrashR03"
-			"text"		"Walk Away"
+			"command"	"vocalize ConceptBlock645"
+			"text"		"Leave Me"
 		}
 		"East"
 		{
@@ -1925,48 +1925,48 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize InfoRemc7m1_tankcar01a"
+			"text"		"Welcome"
 		}
 		"North"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize Airport04_08b"
+			"text"		"Joking"
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize ConceptBlock626"
+			"text"		"Serious"
 		}
 		"East"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize c7m1_saferoom25"
+			"text"		"Meet Someone"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize C7M2CrowsFlySpeak"
+			"text"		"Stupid Birds"
 		}
 		"South"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize c7m1_saferoom03a"
+			"text"		"Why Is That"
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize IntroCrashR05"
+			"text"		"What Is It"
 		}
 		"West"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize IntroCrashR15"
+			"text"		"No"
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize C14M2PowerOutAgainSpeak"
+			"text"		"WTH"
 		}
 	}
 
@@ -2150,7 +2150,7 @@
 		"SouthEast"
 		{
 			"command"	"vocalize C7M3_saferoom010b"
-			"text"		"Pro"
+			"text"		"Make Pro"
 		}
 		"South"
 		{
@@ -2159,18 +2159,18 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize C7M1_saferoom13a"
-			"text"		"Cry"
+			"command"	"vocalize C7M1_saferoom24a"
+			"text"		"Health Nut"
 		}
 		"West"
 		{
 			"command"	"vocalize ConceptBlock639"
-			"text"		"Rant"
+			"text"		"Peace"
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize C7M1_saferoom24a"
-			"text"		"Nut"
+			"command"	"vocalize C7M1_saferoom13a"
+			"text"		"Cry About"
 		}
 	}
 
@@ -2304,8 +2304,8 @@
 		}
 		"South"
 		{
-			"command"	"vocalize C7M1_saferoom22"
-			"text"		"Do You Good"
+			"command"	"vocalize CrashFinaleGenerator2Speak"
+			"text"		"Generator"
 		}
 		"SouthWest"
 		{
@@ -2379,48 +2379,48 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize InfoRemc7m2_listingtug"
+			"text"		"No Francis"
 		}
 		"North"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize C7M2CrowsFlySpeak"
+			"text"		"Stupid Birds"
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize C14M1Intro3a"
+			"text"		"Ass"
 		}
 		"East"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize C7M1_saferoom14"
+			"text"		"Idiot"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize c7m3_saferoom009"
+			"text"		"Beach"
 		}
 		"South"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize C7M2_saferoom06"
+			"text"		"Trusted CEDA"
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize C7M2_saferoom01a"
+			"text"		"Listen"
 		}
 		"West"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize C7M1_saferoom22"
+			"text"		"Do You Good"
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize "
-			"text"		"Blank"
+			"command"	"vocalize C7M3_saferoom003b"
+			"text"		"No"
 		}
 	}
 
@@ -3223,7 +3223,7 @@
 		"West"
 		{
 			"command"	"vocalize WorldC6M2_AfterGate201a"
-			"text"		"Not the Time"
+			"text"		"No Time"
 		}
 		"NorthWest"
 		{
@@ -3337,8 +3337,8 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize C5M3GraveNags02" 
-			"text"		"It Is"
+			"command"	"vocalize iMT_AllAboard" 
+			"text"		"Aboard (L)"
 		}
 		"North"
 		{
@@ -3367,8 +3367,8 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize _c4m2_seestation03" 
-			"text"		"Farmer Joe"
+			"command"	"vocalize iMT_Hippie" 
+			"text"		"Hippie (L)"
 		}
 		"West"
 		{
@@ -3387,8 +3387,8 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize iMT_Tricked"
-			"text"		"Tricked (L)"
+			"command"	"vocalize iMT_Test"
+			"text"		"Test (L)"
 		}
 		"North"
 		{
@@ -3403,7 +3403,7 @@
 		"East"
 		{
 			"command"	"vocalize iMT_ScrewYou"
-			"text"		"Screw (L)"
+			"text"		"Screw Both (L)"
 		}
 		"SouthEast"
 		{
@@ -3422,8 +3422,8 @@
 		}
 		"West"
 		{
-			"command"	"vocalize iMT_Test"
-			"text"		"Ellis Test (L)"
+			"command"	"vocalize iMT_Tricked"
+			"text"		"Tricked (L)"
 		}
 		"NorthWest"
 		{
@@ -3791,8 +3791,8 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize _C2M1_Fall04"
-			"text"		"Funny"
+			"command"	"vocalize iMT_AllAboard" 
+			"text"		"Aboard (L)"
 		}
 		"North"
 		{
