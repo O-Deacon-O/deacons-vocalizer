@@ -449,7 +449,7 @@
 		"West"
 		{
 			"command"	"vocalize PlayerAreaClear"
-			"text"		"Clear (L/1)"
+			"text"		"Clear (1)"
 		}
 		"NorthWest"
 		{
@@ -518,8 +518,8 @@
 		}
 		"North"
 		{
-			"command"	"vocalize iMT_PlayerSuggestHealth"
-			"text"		"Suggest Heal (L)"
+			"command"	"vocalize ResponseSoftDispleasureSwear"
+			"text"		"Displeasure (L)"
 		}
 		"NorthEast"
 		{
@@ -533,33 +533,83 @@
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize iMT_PlayerTransition"
-			"text"		"Close One (L)"
+			"command"	"vocalize iMT_PlayerBreathing"
+			"text"		"Breathe (L)"
 		}
 		"South"
 		{
-			"command"	"vocalize iMT_PlayerFriendlyFire" 
-			"text"		"Friendly fire (L)" 
+			"command"	"vocalize iMT_PlayerTransition"
+			"text"		"Close One (L)"
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize iMT_NervousHumming"
-			"text"		"Humming (L1)"
+			"command"	"vocalize iMT_PlayerMelee"
+			"text"		"Grunt (L)"
 		}
 		"West"
 		{
-			"command"	"vocalize PlayerUsingDefibrillator"
-			"text"		"Defib"
+			"command"	"vocalize iMT_PlayerKilledZombie" 
+			"text"		"Killed It (L)"
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize iMT_PlayerKilledZombie" 
-			"text"		"Killed It (L)"
+			"command"	"vocalize iMT_PlayerSuggestHealth"
+			"text"		"Heal Up (L)"
 		}
 	}
 
 	//--------------------------------------------------------------
 	"Misc6,Survivor,Alive"
+	{
+		"Center"
+		{
+			"command"	"vocalize iMT_AllAboard" 
+			"text"		"Aboard (L)"
+		}
+		"North"
+		{
+			"command"	"vocalize iMT_PlayerGetToVehicleWheels"
+			"text"		"Car/Truck (L)"
+		}
+		"NorthEast"
+		{
+			"command"	"vocalize iMT_PlayerGetToVehicleBoat"
+			"text"		"Boat (L)"
+		}
+		"East"
+		{
+			"command"	"vocalize PlayerLockTheDoorCheckPoint" 
+			"text"		"Door"
+		}
+		"SouthEast"
+		{
+			"command"	"vocalize iMT_PlayerCoughing"
+			"text"		"Cough (L)"
+		}
+		"South"
+		{
+			"command"	"vocalize iMT_SurvivorWasPounced"
+			"text"		"Pounced Other (L)"
+		}
+		"SouthWest"
+		{
+			"command"	"vocalize iMT_PlayerGooedBySpitter"
+			"text"		"Gooed (L)"
+		}
+		"West"
+		{
+			"command"	"vocalize iMT_PlayerNearExit"
+			"text"		"Safe (L)"
+		}
+		"NorthWest"
+		{
+			"command"	"vocalize iMT_PlayerGetToVehicleChopper"
+			"text"		"Chopper (L)"
+		}
+	}
+
+	//--------------------------------------------------------------
+	"Misc7,Survivor,Alive"
 	{
 		"Center"
 		{
@@ -583,8 +633,8 @@
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize iMT_PlayerBreathing"
-			"text"		"Breathing (L)"
+			"command"	"vocalize iMT_PlayerFriendlyFire" 
+			"text"		"Friendly Fire (L)" 
 		}
 		"South"
 		{
@@ -599,7 +649,7 @@
 		"West"
 		{
 			"command"	"vocalize iMT_WitchGettingAngry"
-			"text"		"Witch Angry (L)"
+			"text"		"Angry (L)"
 		}
 		"NorthWest"
 		{
@@ -607,57 +657,7 @@
 			"text"		"Fall Scream (L)"
 		}
 	}
-
-	//--------------------------------------------------------------
-	"Misc7,Survivor,Alive"
-	{
-		"Center"
-		{
-			"command"	"vocalize iMT_PlayerMelee"
-			"text"		"Melee (L)"
-		}
-		"North"
-		{
-			"command"	"vocalize iMT_PlayerGetToVehicleChopper"
-			"text"		"Chopper (L)"
-		}
-		"NorthEast"
-		{
-			"command"	"vocalize iMT_PlayerGetToVehicleBoat"
-			"text"		"Boat (L)"
-		}
-		"East"
-		{
-			"command"	"vocalize PlayerLockTheDoorCheckPoint" 
-			"text"		"Door"
-		}
-		"SouthEast"
-		{
-			"command"	"vocalize iMT_PlayerReloading"
-			"text"		"Reloading (L)"
-		}
-		"South"
-		{
-			"command"	"vocalize iMT_SurvivorWasPounced"
-			"text"		"Pounced Other (L)"
-		}
-		"SouthWest"
-		{
-			"command"	"vocalize iMT_PlayerGooedBySpitter"
-			"text"		"Gooed (L)"
-		}
-		"West"
-		{
-			"command"	"vocalize iMT_PlayerNearExit"
-			"text"		"Safe (L)"
-		}
-		"NorthWest"
-		{
-			"command"	"vocalize iMT_PlayerGetToVehicleWheels"
-			"text"		"Car (L)"
-		}
-	}
-
+	
 	//--------------------------------------------------------------
 	"NPC,Survivor,Alive"
 	{
@@ -907,8 +907,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize CrashCourseR03"
-			"text"		"Zombie"
+			"command"	"vocalize c6m3_outroL4D105a"
+			"text"		"The Mall"
 		}
 	}
 
@@ -982,8 +982,8 @@
 		}
 		"East"
 		{
-			"command"	"vocalize C7M3_saferoom005"
-			"text"		"Movies"
+			"command"	"vocalize IntroCrashR09" 
+			"text"		"Seconded"
 		}
 		"SouthEast"
 		{
@@ -1027,8 +1027,8 @@
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize c6m3_outroL4D105a"
-			"text"		"The Mall"
+			"command"	"vocalize CrashCourseR03"
+			"text"		"Pilot Zombie"
 		}
 		"East"
 		{
@@ -1057,8 +1057,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize C7M1_saferoom20a"
-			"text"		"Be Sure"
+			"command"	"vocalize CrashFinaleTruckResp02"
+			"text"		"Want Truck"
 		}
 	}
 
@@ -1077,8 +1077,8 @@
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize IntroCrashR09" 
-			"text"		"Seconded It"
+			"command"	"vocalize C7M3_saferoom005"
+			"text"		"Zombie Movies"
 		}
 		"East"
 		{
@@ -1093,12 +1093,12 @@
 		"South"
 		{
 			"command"	"vocalize c7m2_saferoom01"
-			"text"		"Quiet Bill"
+			"text"		"Don't Hear It"
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize c7m3_saferoom007"
-			"text"		"Sink"
+			"command"	"vocalize C7M1_saferoom20a"
+			"text"		"Be Sure"
 		}
 		"West"
 		{
@@ -1107,8 +1107,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize CrashFinaleTruckResp02"
-			"text"		"Want Truck"
+			"command"	"vocalize c7m3_saferoom007"
+			"text"		"Sink Movies"
 		}
 	}
 
@@ -1122,13 +1122,13 @@
 		}
 		"North"
 		{
-			"command"	"vocalize iMT_MetalSupply"
-			"text"		"Metal Supply (L)"
+			"command"	"vocalize iMT_SexyBrunette"
+			"text"		"Sexy Brunette (L)"
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize iMT_5000Lawyers"
-			"text"		"5000 Lawyers (L)"
+			"command"	"vocalize iMT_SnowCold"
+			"text"		"Snow/Cold (L)"
 		}
 		"East"
 		{
@@ -1172,13 +1172,13 @@
 		}
 		"North"
 		{
-			"command"	"vocalize iMT_NiceCar"
-			"text"		"Nice Car (L)"
+			"command"	"vocalize iMT_MyBuddyEllis"
+			"text"		"Buddy Ellis (L)"
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize iMT_Really"
-			"text"		"Really (L)"
+			"command"	"vocalize iMT_PilotLicense"
+			"text"		"Pilot License (L)"
 		}
 		"East"
 		{
@@ -1187,8 +1187,8 @@
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize iMT_GoodLuck"
-			"text"		"Good Luck (L)"
+			"command"	"vocalize iMT_NiceCar"
+			"text"		"Nice Car (L)"
 		}
 		"South"
 		{
@@ -1198,17 +1198,17 @@
 		"SouthWest"
 		{
 			"command"	"vocalize iMT_ComeBack"
-			"text"		"Come back (L)"
+			"text"		"Come Back (L)"
 		}
 		"West"
 		{
-			"command"	"vocalize iMT_Steal"
-			"text"		"Steal (L)"
+			"command"	"vocalize iMT_GodDamnYou"
+			"text"		"Maniacs (L)"
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize iMT_SnowCold"
-			"text"		"Snow/Cold (L)"
+			"command"	"vocalize iMT_Really"
+			"text"		"Really (L)"
 		}
 	}
 
@@ -1578,23 +1578,23 @@
 		}
 		"North"
 		{
-			"command"	"vocalize iMT_Dog"
-			"text"		"Dog (L)"
+			"command"	"vocalize iMT_Groovy"
+			"text"		"Groovy (L)"
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize iMT_Camping"
-			"text"		"Camping (L)"
+			"command"	"vocalize iMT_Dog"
+			"text"		"That Dog (L)"
 		}
 		"East"
 		{
-			"command"	"vocalize iMT_Deer"
-			"text"		"Deer (L)"
+			"command"	"vocalize iMT_Brave" 
+			"text"		"Brave (L)"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize iMT_Groovy"
-			"text"		"Groovy (L)"
+			"command"	"vocalize iMT_Hersch"
+			"text"		"Drove Hersch (L)"
 		}
 		"South"
 		{
@@ -1603,18 +1603,18 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize iMT_NotManyLeft"
-			"text"		"Few Left (L)"
+			"command"	"vocalize iMT_Shit"
+			"text"		"Some Shit (L)"
 		}
 		"West"
 		{
-			"command"	"vocalize iMT_Brave" 
-			"text"		"Brave (L)"
+			"command"	"vocalize iMT_Hero"
+			"text"		"Hero (L)"
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize iMT_Recycle" 
-			"text"		"Recycle (L)"
+			"command"	"vocalize iMT_FrozenBeard"
+			"text"		"Frozen Beard (L)"
 		}
 	}
 
@@ -1628,13 +1628,13 @@
 		}
 		"North"
 		{
-			"command"	"vocalize iMT_WomanOfTaste"
-			"text"		"Woman (L)"
+			"command"	"vocalize iMT_HateToo"
+			"text"		"Hate Too (L)"
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize iMT_HateToo"
-			"text"		"Hate Too (L)"
+			"command"	"vocalize iMT_WomanOfTaste"
+			"text"		"Woman Taste (L)"
 		}
 		"East"
 		{
@@ -1658,8 +1658,8 @@
 		}
 		"West"
 		{
-			"command"	"vocalize iMT_Slow"
-			"text"		"Slow (L)"
+			"command"	"vocalize iMT_HateHat"
+			"text"		"Hat (L)"
 		}
 		"NorthWest"
 		{
@@ -2027,28 +2027,28 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize iMT_TankFactory"
-			"text"		"Joke (L)"
+			"command"	"vocalize iMT_Belch"
+			"text"		"Belch (L)"
 		}
 		"North"
 		{
 			"command"	"vocalize iMT_GordonFreeman"
-			"text"		"Freeman (L)"
+			"text"		"Gordon Freeman (L)"
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize iMT_Hero"
-			"text"		"Abused (L)"
+			"command"	"vocalize iMT_IT"
+			"text"		"I.T. (L)"
 		}
 		"East"
 		{
-			"command"	"vocalize iMT_Prison"
-			"text"		"Prison (L)"
+			"command"	"vocalize iMT_Alley"
+			"text"		"Alley (L)"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize iMT_IdiotToo"
-			"text"		"Idiot Too (L)"
+			"command"	"vocalize iMT_TankFactory"
+			"text"		"Tank Factory (L)"
 		}
 		"South"
 		{
@@ -2057,18 +2057,18 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize iMT_WarmUp"
-			"text"		"Warm Up (L)"
+			"command"	"vocalize iMT_Gross"
+			"text"		"Gross Shit (L)"
 		}
 		"West"
 		{
-			"command"	"vocalize iMT_Alley"
-			"text"		"Alley (L)"
+			"command"	"vocalize iMT_Hero"
+			"text"		"Abuse (L)"
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize iMT_Recycle"
-			"text"		"Recycle (L)"
+			"command"	"vocalize iMT_RifleRange"
+			"text"		"Rifle Range (L)"
 		}
 	}
 
@@ -2088,12 +2088,12 @@
 		"NorthEast"
 		{
 			"command"	"vocalize iMT_Believing"
-			"text"		"Believing (L)"
+			"text"		"Not Make It (L)"
 		}
 		"East"
 		{
-			"command"	"vocalize iMT_Okay"
-			"text"		"Okay (L)"
+			"command"	"vocalize iMT_WallStreet"
+			"text"		"Wall Street (L)"
 		}
 		"SouthEast"
 		{
@@ -2112,13 +2112,13 @@
 		}
 		"West"
 		{
-			"command"	"vocalize iMT_New"
-			"text"		"New (L)"
+			"command"	"vocalize iMT_WontWork"
+			"text"		"Won't Work (L)"
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize iMT_WontWork"
-			"text"		"Won't Work (L)"
+			"command"	"vocalize iMT_New"
+			"text"		"New Zombie (L)"
 		}
 	}
 
@@ -2221,8 +2221,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize C7M1_saferoom13a"
-			"text"		"Cry About"
+			"command"	"vocalize ConceptBlock696"
+			"text"		"Zombies"
 		}
 	}
 
@@ -2242,7 +2242,7 @@
 		"NorthEast"
 		{
 			"command"	"vocalize C7M1_saferoom21b"
-			"text"		"Plank"
+			"text"		"Walk Plank"
 		}
 		"East"
 		{
@@ -2271,8 +2271,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize ConceptBlock696"
-			"text"		"Zombies"
+			"command"	"vocalize C7M1_saferoom13a"
+			"text"		"Cry About"
 		}
 	}
 
@@ -2481,8 +2481,8 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize iMT_Cold"
-			"text"		"Cold (L)"
+			"command"	"vocalize iMT_Hallelujah"
+			"text"		"Hallelujah (L)"
 		}
 		"North"
 		{
@@ -2496,23 +2496,23 @@
 		}
 		"East"
 		{
-			"command"	"vocalize iMT_Phone"
-			"text"		"Phone (L)"
+			"command"	"vocalize iMT_Home"
+			"text"		"Home (L)"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize iMT_Wheel"
-			"text"		"Wheel (L)"
+			"command"	"vocalize iMT_NotPretty"
+			"text"		"Not Pretty (L)"
 		}
 		"South"
 		{
-			"command"	"vocalize iMT_KnowingLouis"
-			"text"		"Knowing Louis (L)"
+			"command"	"vocalize iMT_Cold"
+			"text"		"Too Cold (L)"
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize iMT_Lonely"
-			"text"		"Lonely (L)"
+			"command"	"vocalize iMT_Stink"
+			"text"		"Stink Shit (L)"
 		}
 		"West"
 		{
@@ -2521,8 +2521,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize iMT_LastFight"
-			"text"		"Get Some (L)"
+			"command"	"vocalize iMT_Beautiful"
+			"text"		"Beautiful (L)"
 		}
 	}
 
@@ -2536,23 +2536,23 @@
 		}
 		"North"
 		{
-			"command"	"vocalize iMT_NotPretty"
-			"text"		"Not Pretty (L)"
+			"command"	"vocalize iMT_GoodRun"
+			"text"		"Good Run (L)"
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize iMT_JobDone"
-			"text"		"Job's Done (L)"
+			"command"	"vocalize iMT_LastFight"
+			"text"		"Last Fight (L)"
 		}
 		"East"
 		{
-			"command"	"vocalize iMT_Plan"
-			"text"		"Plan (L)"
+			"command"	"vocalize iMT_Family"
+			"text"		"Only Family (L)"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize iMT_BareHands"
-			"text"		"Bare Hands (L)"
+			"command"	"vocalize iMT_JobDone"
+			"text"		"Job's Done (L)"
 		}
 		"South"
 		{
@@ -2566,8 +2566,8 @@
 		}
 		"West"
 		{
-			"command"	"vocalize iMT_Birds"
-			"text"		"Birds (L)"
+			"command"	"vocalize iMT_BareHands"
+			"text"		"Bare Hands (L)"
 		}
 		"NorthWest"
 		{
@@ -2935,18 +2935,18 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize iMT_Tits"
-			"text"		"Tits (L)"
+			"command"	"vocalize iMT_Aye"
+			"text"		"Aye (L)"
 		}
 		"North"
 		{
-			"command"	"vocalize iMT_NoNoNo"
-			"text"		"No No No (L)"
+			"command"	"vocalize iMT_Singing"
+			"text"		"Singing (L)"
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize iMT_Charming"
-			"text"		"Charming (L)"
+			"command"	"vocalize iMT_Turd"
+			"text"		"Turd (L)"
 		}
 		"East"
 		{
@@ -2960,8 +2960,8 @@
 		}
 		"South"
 		{
-			"command"	"vocalize iMT_GunStore"
-			"text"		"Guns (L)"
+			"command"	"vocalize iMT_LoveGuns"
+			"text"		"Love Guns (L)"
 		}
 		"SouthWest"
 		{
@@ -2985,33 +2985,33 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize iMT_Aye"
-			"text"		"Aye (L)"
+			"command"	"vocalize iMT_Tits"
+			"text"		"Tits (L)"
 		}
 		"North"
 		{
-			"command"	"vocalize iMT_Learning"
-			"text"		"Learning (L)"
+			"command"	"vocalize iMT_Hate"
+			"text"		"Hate Things (L)"
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize iMT_Turd"
-			"text"		"Turd (L)"
+			"command"	"vocalize iMT_Charming"
+			"text"		"Charming (L)"
 		}
 		"East"
-		{
-			"command"	"vocalize iMT_Something"
-			"text"		"Something (L)"
-		}
-		"SouthEast"
 		{
 			"command"	"vocalize iMT_NewVoices"
 			"text"		"New Voices (L)"
 		}
+		"SouthEast"
+		{
+			"command"	"vocalize iMT_NoNoNo"
+			"text"		"No No No (L)"
+		}
 		"South"
 		{
 			"command"	"vocalize iMT_WhereFrom"
-			"text"		"Where from (L)"
+			"text"		"Where From (L)"
 		}
 		"SouthWest"
 		{
@@ -3020,8 +3020,8 @@
 		}
 		"West"
 		{
-			"command"	"vocalize iMT_Hate"
-			"text"		"Hate (L)"
+			"command"	"vocalize iMT_NickOCD"
+			"text"		"Nick OCD (L)"
 		}
 		"NorthWest"
 		{
@@ -3119,8 +3119,8 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize WorldC6M2_InSewer201a" 
-			"text"		"Don't You Dare"
+			"command"	"vocalize DLC1_C6M2_SafeRoomConvo10b"
+			"text"		"Yeah Haha"
 		}
 		"West"
 		{
@@ -3149,8 +3149,8 @@
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize WeddingWitchDead03" 
-			"text"		"Nice Coach"
+			"command"	"vocalize C1M2SafeRoomb2"
+			"text"		"Paying Off"
 		}
 		"East"
 		{
@@ -3169,8 +3169,8 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize C1M4NearFinale02a" 
-			"text"		"Screwed"
+			"command"	"vocalize WorldC502SmellBath3"
+			"text"		"Messed Up"
 		}
 		"West"
 		{
@@ -3180,7 +3180,7 @@
 		"NorthWest"
 		{
 			"command"	"vocalize C5M3SeeGraveyard01"
-			"text"		"Panic"
+			"text"		"Just Panic"
 		}
 	}
 
@@ -3219,8 +3219,8 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize WorldIntroC31b1"
-			"text"		"Friendly"
+			"command"	"vocalize C3M2SafeRoomb2"
+			"text"		"Cesspool"
 		}
 		"West"
 		{
@@ -3314,13 +3314,13 @@
 		}
 		"South"
 		{
-			"command"	"vocalize DLC1_C6M2_SafeRoomConvo10b"
-			"text"		"Yeah Haha"
+			"command"	"vocalize WorldC6M2_InSewer201a" 
+			"text"		"Don't You Dare"
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize C3M2SafeRoomb2"
-			"text"		"Cesspool"
+			"command"	"vocalize WorldIntroC31b1"
+			"text"		"Friendly"
 		}
 		"West"
 		{
@@ -3329,8 +3329,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize WorldC502SmellBath3"
-			"text"		"Messed Up"
+			"command"	"vocalize C1M4NearFinale02a" 
+			"text"		"Screwed"
 		}
 	}
 
@@ -3349,8 +3349,8 @@
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize C1M2SafeRoomb2"
-			"text"		"Paying Off"
+			"command"	"vocalize WeddingWitchDead03" 
+			"text"		"Nice Coach"
 		}
 		"East"
 		{
@@ -3389,13 +3389,13 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize iMT_AllAboard" 
-			"text"		"Aboard (L)"
+			"command"	"vocalize iMT_Quiet" 
+			"text"		"Quiet (L)"
 		}
 		"North"
 		{
-			"command"	"vocalize iMT_Feeling"
-			"text"		"Feeling (L)"
+			"command"	"vocalize iMT_NotDie"
+			"text"		"Not Die (L)"
 		}
 		"NorthEast"
 		{
@@ -3419,18 +3419,18 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize iMT_Hippie" 
-			"text"		"Hippie (L)"
+			"command"	"vocalize iMT_Test"
+			"text"		"Test It (L)"
 		}
 		"West"
 		{
-			"command"	"vocalize iMT_Fish"
-			"text"		"Fish (L)"
+			"command"	"vocalize iMT_Tricked"
+			"text"		"Tricked (L)"
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize iMT_NotDie"
-			"text"		"Not Die (L)"
+			"command"	"vocalize iMT_Feeling"
+			"text"		"Feeling (L)"
 		}
 	}
 
@@ -3439,13 +3439,13 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize iMT_Test"
-			"text"		"Test (L)"
+			"command"	"vocalize iMT_Hippie" 
+			"text"		"Hippie (L)"
 		}
 		"North"
 		{
-			"command"	"vocalize iMT_Depressing"
-			"text"		"Depressing (L)"
+			"command"	"vocalize iMT_ScrewYou"
+			"text"		"Screw Both (L)"
 		}
 		"NorthEast"
 		{
@@ -3454,8 +3454,8 @@
 		}
 		"East"
 		{
-			"command"	"vocalize iMT_ScrewYou"
-			"text"		"Screw Both (L)"
+			"command"	"vocalize iMT_Depressing"
+			"text"		"Depressing (L)"
 		}
 		"SouthEast"
 		{
@@ -3474,8 +3474,8 @@
 		}
 		"West"
 		{
-			"command"	"vocalize iMT_Tricked"
-			"text"		"Tricked (L)"
+			"command"	"vocalize iMT_Fish"
+			"text"		"Fish (L)"
 		}
 		"NorthWest"
 		{
@@ -3583,8 +3583,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize C6M1Intro_08a"
-			"text"		"Got It"
+			"command"	"vocalize C6M1Intro_20d"
+			"text"		"Vampires"
 		}
 	}
 
@@ -3634,7 +3634,7 @@
 		"NorthWest"
 		{
 			"command"	"vocalize C1M2SafeRoomb2"
-			"text"		"Attitude"
+			"text"		"Bad Attitude"
 		}
 	}
 
@@ -3784,7 +3784,7 @@
 		"NorthWest"
 		{
 			"command"	"vocalize WorldC502NotZombies3b" 
-			"text"		"True"
+			"text"		"True That"
 		}
 	}
 
@@ -3793,8 +3793,8 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize DLC1_C6M2_SafeRoomConvo13b"
-			"text"		"Cheer"
+			"command"	"vocalize WorldC3M1FerryCrossingG01"
+			"text"		"Valley"
 		}
 		"North"
 		{
@@ -3823,13 +3823,13 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize WorldC3M1FerryCrossingG01"
-			"text"		"Valley"
+			"command"	"vocalize DLC1_C6M2_SafeRoomConvo19b"
+			"text"		"Lose Weight"
 		}
 		"West"
 		{
-			"command"	"vocalize DLC1_C6M2_SafeRoomConvo19b"
-			"text"		"Weight"
+			"command"	"vocalize DLC1_C6M2_SafeRoomConvo13b"
+			"text"		"Cheer"
 		}
 		"NorthWest"
 		{
@@ -3843,8 +3843,8 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize iMT_AllAboard" 
-			"text"		"Aboard (L)"
+			"command"	"vocalize iMT_Ride"
+			"text"		"Ride (L)"
 		}
 		"North"
 		{
@@ -3878,8 +3878,8 @@
 		}
 		"West"
 		{
-			"command"	"vocalize iMT_Ride"
-			"text"		"Ride (L)"
+			"command"	"vocalize iMT_Chicken"
+			"text"		"Chicken (L)"
 		}
 		"NorthWest"
 		{
@@ -3893,28 +3893,28 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize iMT_Fair"
-			"text"		"Fair (L)"
+			"command"	"vocalize iMT_LouisRules" 
+			"text"		"Louis (L)"
 		}
 		"North"
 		{
-			"command"	"vocalize iMT_LouisRules" 
-			"text"		"Louis (L)"
+			"command"	"vocalize iMT_GetBusy"
+			"text"		"Get Busy (L)"
 		}
 		"NorthEast"
 		{
 			"command"	"vocalize iMT_Killing" 
-			"text"		"Killing (L)"
+			"text"		"Good Killing (L)"
 		}
 		"East"
 		{
-			"command"	"vocalize iMT_AllAboard"
-			"text"		"Aboard (L)"
+			"command"	"vocalize iMT_Swallow" 
+			"text"		"Swallow (L)"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize WorldC6M2_Tattoo02b" 
-			"text"		"Secrets (L)"
+			"command"	"vocalize iMT_Night"
+			"text"		"Hell Night (L)"
 		}
 		"South"
 		{
@@ -3928,13 +3928,13 @@
 		}
 		"West"
 		{
-			"command"	"vocalize iMT_Night"
-			"text"		"Night (L)"
+			"command"	"vocalize WorldC6M2_Tattoo02b" 
+			"text"		"Secrets (L)"
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize iMT_GetBusy"
-			"text"		"Get Busy (L)"
+			"command"	"vocalize iMT_Fair"
+			"text"		"Sounds Fair (L)"
 		}
 	}
 
@@ -4307,13 +4307,13 @@
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize iMT_AllAboard"
-			"text"		"Aboard (L)"
+			"command"	"vocalize iMT_Dog"
+			"text"		"Talk Dogs (L)"
 		}
 		"East"
 		{
-			"command"	"vocalize iMT_SayingZoey"
-			"text"		"Zoey (L)"
+			"command"	"vocalize iMT_Biscuit"
+			"text"		"Biscuit (L)"
 		}
 		"SouthEast"
 		{
@@ -4347,8 +4347,8 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize iMT_Madam"
-			"text"		"Ma'am (L)"
+			"command"	"vocalize iMT_SayingZoey"
+			"text"		"Zoey (L)"
 		}
 		"North"
 		{
@@ -4358,17 +4358,17 @@
 		"NorthEast"
 		{
 			"command"	"vocalize iMT_GotYou"
-			"text"		"Got you (L)"
+			"text"		"Got You (L)"
 		}
 		"East"
 		{
-			"command"	"vocalize iMT_Dog"
-			"text"		"Dogs (L)"
+			"command"	"vocalize iMT_InLove"
+			"text"		"In Love (L)"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize iMT_InLove"
-			"text"		"In Love (L)"
+			"command"	"vocalize iMT_Break"
+			"text"		"Bathroom Break (L)"
 		}
 		"South"
 		{
@@ -4377,18 +4377,18 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize iMT_InHonor"
-			"text"		"In Honor (L)"
+			"command"	"vocalize iMT_Madam"
+			"text"		"Yes Ma'am (L)"
 		}
 		"West"
 		{
-			"command"	"vocalize iMT_Break"
-			"text"		"Break (L)"
+			"command"	"vocalize iMT_InHonor"
+			"text"		"In Honor (L)"
 		}
 		"NorthWest"
 		{
 			"command"	"vocalize iMT_Attitude"
-			"text"		"Attitude (L)"
+			"text"		"Good Attitude (L)"
 		}
 	}
 
