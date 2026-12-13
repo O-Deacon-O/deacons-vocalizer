@@ -16,21 +16,27 @@ My version of a Left 4 Dead 2 vocalizer mod.
 
 ## Installation
 
-1. Clone or download this repository:
+1. **Clone or download this repository:**
 ```bash
 git clone https://github.com/O-Deacon-O/deacons-vocalizer.git
 ```
-2. Pack the mod folder into a `.vpk` file:
+2. **Pack the mod folder into a `.vpk` file:**
+
 Drag your mod project folder onto `vpk.exe`, or run it from a terminal:
 ```bash
 "<path-to-vpk.exe>" "<path-to-mod-folder>"
 ```
-3. Install the `.vpk` into Left 4 Dead 2:
+3. **Install the `.vpk` into Left 4 Dead 2:**
+
 Move or copy the generated `.vpk` file into your Left 4 Dead 2 `addons` folder (for example, `...\Steam\steamapps\common\Left 4 Dead 2\left4dead2\addons\`), then launch the game.
+
+## Help
+
+If you have any questions, send me an email (dcbooker1321@gmail.com) or leave a comment on my steam profile ([Deacon](https://steamcommunity.com/profiles/76561198877244938/)) and I'll do my best to answer them.
 
 ## Credits
 
-This vocalizer is derived from:
+This add-on is derived from:
 - [Bing's Vocalizer](https://steamcommunity.com/sharedfiles/filedetails/?id=1841406297)
 - [Cucker's Vocalizer](https://steamcommunity.com/sharedfiles/filedetails/?id=1358204354)
 - [Helrika's Vocalizer](https://steamcommunity.com/sharedfiles/filedetails/?id=2406566627)
