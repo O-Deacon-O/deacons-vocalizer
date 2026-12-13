@@ -1,3 +1,37 @@
 # Deacon's Vocalizer
 
 My version of a Left 4 Dead 2 vocalizer mod.
+
+## Features
+
+- 14 shared radial menus
+- 9 character-specific radial menus
+- Dedicated radial menus for NPCs, gameplay options, character selection/switching, and going idle
+- Fully compatible with *The Last Stand* and newer updates (i.e. all lines **should** work properly)
+- Built with **ion's** VScript talker to prevent conflicts against other talkers
+
+## Requirements
+
+- **Left 4 Dead 2 Authoring Tools:** Required if you plan to pack the mod into a `.vpk` file for in-game use. Install it from the **Tools** section in your Steam library to get `vpk.exe` (typically found in your game or Authoring Tools `bin` folder).
+
+## Installation
+
+1. Clone or download this repository:
+```bash
+git clone https://github.com/O-Deacon-O/deacons-vocalizer.git
+```
+2. Pack the mod folder into a `.vpk` file:
+Drag your mod project folder onto `vpk.exe`, or run it from a terminal:
+```bash
+"<path-to-vpk.exe>" "<path-to-mod-folder>"
+```
+3. Install the `.vpk` into Left 4 Dead 2:
+Move or copy the generated `.vpk` file into your Left 4 Dead 2 `addons` folder (for example, `...\Steam\steamapps\common\Left 4 Dead 2\left4dead2\addons\`), then launch the game.
+
+## Credits
+
+This vocalizer is derived from:
+- [Bing's Vocalizer](https://steamcommunity.com/sharedfiles/filedetails/?id=1841406297)
+- [Cucker's Vocalizer](https://steamcommunity.com/sharedfiles/filedetails/?id=1358204354)
+- [Helrika's Vocalizer](https://steamcommunity.com/sharedfiles/filedetails/?id=2406566627)
+- [ion's Vocalizer](https://steamcommunity.com/sharedfiles/filedetails/?id=698857882)
