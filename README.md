@@ -1,6 +1,6 @@
 # Deacon's Vocalizer
 
-My version of a Left 4 Dead 2 vocalizer mod.
+A Left 4 Dead 2 vocalizer add-on for practical and fun use.
 
 ## Features
 
@@ -16,17 +16,17 @@ My version of a Left 4 Dead 2 vocalizer mod.
 
 ## Installation
 
-1. **Clone or download this repository:**
+**1. Clone or download this repository:**
 ```bash
 git clone https://github.com/O-Deacon-O/deacons-vocalizer.git
 ```
-2. **Pack the mod folder into a `.vpk` file:**
+**2. Pack the mod folder into a `.vpk` file:**
 
 Drag your mod project folder onto `vpk.exe`, or run it from a terminal:
 ```bash
 "<path-to-vpk.exe>" "<path-to-mod-folder>"
 ```
-3. **Install the `.vpk` into Left 4 Dead 2:**
+**3. Install the `.vpk` into Left 4 Dead 2:**
 
 Move or copy the generated `.vpk` file into your Left 4 Dead 2 `addons` folder (for example, `...\Steam\steamapps\common\Left 4 Dead 2\left4dead2\addons\`), then launch the game.
 
