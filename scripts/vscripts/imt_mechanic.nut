@@ -2701,6 +2701,22 @@ local Mechanic =
 }
 
 {
+	name = "iMT_ComingBabyMechanic",
+	criteria =
+	[
+		[ "concept", "iMT_ComingBaby" ], [ "who", "Mechanic" ]
+	],
+	responses =
+	[
+		{ scenename = "scenes/Mechanic/DLC1_C6M3_FinaleBridgeRun01.vcd" }  //I'm coming baby!
+		{ scenename = "scenes/Mechanic/DLC1_C6M3_FinaleBridgeRun02.vcd" }  //I'm coming baby!
+		{ scenename = "scenes/Mechanic/DLC1_C6M3_FinaleBridgeRun06.vcd" }  //I'm coming baby! I'm comin'!
+		{ scenename = "scenes/Mechanic/DLC1_C6M3_FinaleBridgeRun07.vcd" }  //I'm comin'! I'm sorry I left you!
+	],
+	group_params = none
+}
+
+{
 	name = "iMT_DogMechanic",
 	criteria =
 	[

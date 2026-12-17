@@ -2048,6 +2048,19 @@ local Gambler =
 }
 
 {
+	name = "iMT_NotCareGambler",
+	criteria =
+	[
+		[ "concept", "iMT_NotCare" ], [ "who", "Gambler" ]
+	],
+	responses =
+	[
+		{ scenename = "scenes/Gambler/EllisInterrupt09.vcd" }  //I don't care. NOBODY CARES!
+	],
+	group_params = none
+}
+
+{
 	name = "iMT_NotDieGambler",
 	criteria =
 	[
