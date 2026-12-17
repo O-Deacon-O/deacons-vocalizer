@@ -30,6 +30,24 @@ Drag your mod project folder onto `vpk.exe`, or run it from a terminal:
 
 Move or copy the generated `.vpk` file into your Left 4 Dead 2 `addons` folder (for example, `...\Steam\steamapps\common\Left 4 Dead 2\left4dead2\addons\`), then launch the game.
 
+## Usage
+
+### Setup
+
+Launch the game and navigate to your **Edit Keys/Buttons**. Scroll down to the **VOCALIZER RADIAL MENUS** section and assign your preferred keybinds. **Note:** Make sure you disable any other vocalizers or add-ons that use radial menus to avoid conflict.
+
+### Character-Specific Menus
+
+To use character-specific voice lines, press and hold the key for **Character selection** menu and choose your current character. After that, you'll be able to use its character-specific menus.
+
+### Labels
+
+Some radial menus have voice lines that include an annotation, like **(L)** or **(2)**, next to their name to indicate where or when they can be used:
+- (1) – Exclusive to L4D1 survivors
+- (2) – Exclusive to L4D2 survivors
+- (L) – Exclusive to non-official Valve servers
+- (S) – Only available in the saferoom
+
 ## Help
 
 If you have any questions, send me an email (dcbooker1321@gmail.com) or leave a comment on my steam profile ([Deacon](https://steamcommunity.com/profiles/76561198877244938/)) and I'll do my best to answer them.
