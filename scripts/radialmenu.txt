@@ -29,7 +29,7 @@
 		"East"
 		{
 			"command"	"vocalize PlayerHurryUp"
-			"text"		"Hurry"
+			"text"		"Hurry Up"
 		}
 		"SouthEast"
 		{
@@ -44,17 +44,17 @@
 		"SouthWest"
 		{
 			"command"	"vocalize PlayerWarnCareful"
-			"text" 		"Careful"
+			"text" 		"Be Careful"
 		}
 		"West"
 		{
 			"command"	"vocalize PlayerAlertGiveItem"
-			"text"		"Take"
+			"text"		"Take It"
 		}
 		"NorthWest"
 		{
 			"command"	"vocalize PlayerLeadOn"
-			"text"		"Lead"
+			"text"		"Lead On"
 		}
 	}
 
@@ -123,8 +123,8 @@
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize PlayerFriendlyFire"
-			"text"		"Stop It"
+			"command"	"vocalize PlayerBackUp"
+			"text"		"Back Up"
 		}
 		"East"
 		{
@@ -143,8 +143,8 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize PlayerBackUp"
-			"text"		"Back Up"
+			"command"	"vocalize PlayerFriendlyFire"
+			"text"		"Stop It"
 		}
 		"West"
 		{
@@ -213,13 +213,13 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize PlayerKillThatLight"  
-			"text"		"Lights Off"
+			"command"	"vocalize WitchGettingAngry"
+			"text"		"Angry"
 		}
 		"North"
 		{
-			"command"	"vocalize PlayerStayTogether" 
-			"text"		"Stay Together"
+			"command"	"vocalize PlayerKillThatLight"  
+			"text"		"Lights Off"
 		}
 		"NorthEast"
 		{
@@ -354,7 +354,7 @@
 		"NorthWest"
 		{
 			"command"	"vocalize C6M1_IntotheparkNoHealth" 
-			"text"		"Grab Healthkit (2)"
+			"text"		"Grab Medkit (2)"
 		}
 	}
 
@@ -518,8 +518,8 @@
 		}
 		"North"
 		{
-			"command"	"vocalize ResponseSoftDispleasureSwear"
-			"text"		"Displeasure (L)"
+			"command"	"vocalize PlayerStayTogether" 
+			"text"		"Stay Together"
 		}
 		"NorthEast"
 		{
@@ -533,18 +533,18 @@
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize iMT_PlayerBreathing"
-			"text"		"Breathe (L)"
+			"command"	"vocalize iMT_PlayerCoughing"
+			"text"		"Cough (L)"
 		}
 		"South"
 		{
-			"command"	"vocalize iMT_PlayerTransition"
-			"text"		"Close One (L)"
+			"command"	"vocalize iMT_PlayerWitchChasing"
+			"text"		"Chasing (L)"
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize iMT_PlayerMelee"
-			"text"		"Grunt (L)"
+			"command"	"vocalize iMT_PlayerGooedBySpitter"
+			"text"		"Gooed (L)"
 		}
 		"West"
 		{
@@ -579,22 +579,22 @@
 		"East"
 		{
 			"command"	"vocalize PlayerLockTheDoorCheckPoint" 
-			"text"		"Door"
+			"text"		"Door (S)"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize iMT_PlayerCoughing"
-			"text"		"Cough (L)"
+			"command"	"vocalize iMT_PlayerBreathing"
+			"text"		"Breathe (L)"
 		}
 		"South"
 		{
-			"command"	"vocalize iMT_SurvivorWasPounced"
-			"text"		"Pounced Other (L)"
+			"command"	"vocalize iMT_PlayerTransition"
+			"text"		"Close One (L)"
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize iMT_PlayerGooedBySpitter"
-			"text"		"Gooed (L)"
+			"command"	"vocalize iMT_PlayerMelee"
+			"text"		"Grunt (L)"
 		}
 		"West"
 		{
@@ -613,13 +613,13 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize iMT_PlayerMourn"
-			"text"		"Mourn (L)"
+			"command"	"vocalize iMT_BattleCry" 
+			"text"		"Rage (L)"
 		}
 		"North"
 		{
-			"command"	"vocalize iMT_BattleCry" 
-			"text"		"Rampage (L)"
+			"command"	"vocalize ResponseSoftDispleasureSwear"
+			"text"		"Displeasure (L)"
 		}
 		"NorthEast"
 		{
@@ -628,8 +628,8 @@
 		}
 		"East"
 		{
-			"command"	"vocalize iMT_PlayerWitchChasing"
-			"text"		"Chasing (L)"
+			"command"	"vocalize iMT_PlayerGoingToDie" 
+			"text"		"Dying (L)"
 		}
 		"SouthEast"
 		{
@@ -638,8 +638,8 @@
 		}
 		"South"
 		{
-			"command"	"vocalize iMT_PlayerGoingToDie" 
-			"text"		"Black and White (L)"
+			"command"	"vocalize iMT_SurvivorWasPounced"
+			"text"		"Pounced Other (L)"
 		}
 		"SouthWest"
 		{
@@ -648,8 +648,8 @@
 		}
 		"West"
 		{
-			"command"	"vocalize iMT_WitchGettingAngry"
-			"text"		"Angry (L)"
+			"command"	"vocalize iMT_PlayerMourn"
+			"text"		"Mourn (L)"
 		}
 		"NorthWest"
 		{
@@ -893,7 +893,7 @@
 		"South"
 		{
 			"command"	"vocalize IntroCrashR07"
-			"text"		"Francis All Right"
+			"text"		"You All Right"
 		}
 		"SouthWest"
 		{
@@ -978,7 +978,7 @@
 		"NorthEast"
 		{
 			"command"	"vocalize c6m3_outroL4D107a"
-			"text"		"10 Minutes"
+			"text"		"Ten Minutes"
 		}
 		"East"
 		{
@@ -1008,7 +1008,7 @@
 		"NorthWest"
 		{
 			"command"	"vocalize c6m3_outroL4D101a"
-			"text"		"Us 3"
+			"text"		"Us Three"
 		}
 	}
 
@@ -1252,7 +1252,7 @@
 		"SouthWest"
 		{	
 			"command"	"vocalize c7m1_saferoom12a"
-			"text"		"Pissed"
+			"text"		"You Pissed"
 		}
 		"West"
 		{
@@ -1347,7 +1347,7 @@
 		"South"
 		{
 			"command"	"vocalize ConceptBlock721"
-			"text"		"Hell"
+			"text"		"Go to Hell"
 		}
 		"SouthWest"
 		{
@@ -1534,7 +1534,7 @@
 		"NorthEast"
 		{
 			"command"	"vocalize CrashYerKidding"
-			"text"		"Kidding"
+			"text"		"Kidding Right"
 		}
 		"East"
 		{
@@ -1708,7 +1708,7 @@
 		"SouthWest"
 		{
 			"command"	"vocalize C7M1_saferoom12"
-			"text"		"Pissed"
+			"text"		"I'm Pissed"
 		}
 		"West"
 		{
@@ -1867,8 +1867,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize IntroCrashR31"
-			"text"		"Scenery"
+			"command"	"vocalize C7M3_saferoom013c"
+			"text"		"Long Life"
 		}
 	}
 
@@ -1943,7 +1943,7 @@
 		"East"
 		{
 			"command"	"vocalize hospital04_path02a"
-			"text"		"Stairs"
+			"text"		"Workout"
 		}
 		"SouthEast"
 		{
@@ -1962,8 +1962,8 @@
 		}
 		"West"
 		{
-			"command"	"vocalize C7M3_saferoom013c"
-			"text"		"Long"
+			"command"	"vocalize IntroCrashR31"
+			"text"		"Scenery"
 		}
 		"NorthWest"
 		{
@@ -1988,7 +1988,7 @@
 		"NorthEast"
 		{
 			"command"	"vocalize Airport04_08b"
-			"text"		"Joking"
+			"text"		"Joking Right"
 		}
 		"East"
 		{
@@ -2007,8 +2007,8 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize c7m1_saferoom25"
-			"text"		"Meet"
+			"command"	"vocalize ResponseWeCanStill"
+			"text"		"Yes"
 		}
 		"West"
 		{
@@ -2018,7 +2018,7 @@
 		"NorthWest"
 		{
 			"command"	"vocalize ConceptBlock626"
-			"text"		"Serious"
+			"text"		"Ain't Serious"
 		}
 	}
 
@@ -2038,7 +2038,7 @@
 		"NorthEast"
 		{
 			"command"	"vocalize iMT_IT"
-			"text"		"I.T. (L)"
+			"text"		"Miss I.T. (L)"
 		}
 		"East"
 		{
@@ -2192,7 +2192,7 @@
 		"NorthEast"
 		{
 			"command"	"vocalize ConceptBlock608"
-			"text"		"Tease"
+			"text"		"Roast"
 		}
 		"East"
 		{
@@ -2487,7 +2487,7 @@
 		"North"
 		{
 			"command"	"vocalize iMT_10Miles"
-			"text"		"10 Miles (L)"
+			"text"		"Ten Miles (L)"
 		}
 		"NorthEast"
 		{
@@ -2750,8 +2750,8 @@
 		}
 		"East"
 		{
-			"command"	"vocalize _c1m4startelevator3c"
-			"text"		"Plan"
+			"command"	"vocalize C2M5_Button2Yell"
+			"text"		"Song"
 		}
 		"SouthEast"
 		{
@@ -2760,8 +2760,8 @@
 		}
 		"South"
 		{
-			"command"	"vocalize DLC1_C6M2_SafeRoomConvo08f"
-			"text"		"Better Looking"
+			"command"	"vocalize InfoRemC3M2Bathtub3"
+			"text"		"Fair Enough"
 		}
 		"SouthWest"
 		{
@@ -2806,7 +2806,7 @@
 		"SouthEast"
 		{
 			"command"	"vocalize DLC1_C6M2_SafeRoomConvo01a"
-			"text"		"Nicer"
+			"text"		"He's Nicer"
 		}
 		"South"
 		{
@@ -2815,8 +2815,8 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize DLC1_C6M2_SafeRoomConvo07a"
-			"text"		"Crazy"
+			"command"	"vocalize C5M5_Button2207"
+			"text"		"That's Sweet"
 		}
 		"West"
 		{
@@ -2825,8 +2825,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize C1M4NearFinale03a"  
-			"text"		"Rescue Vibe"
+			"command"	"vocalize WorldC3M1FerryCrossingC04"
+			"text"		"Sounds Right"
 		}
 	}
 
@@ -2871,7 +2871,7 @@
 		"West"
 		{
 			"command"	"vocalize C1M3AlarmOffa"
-			"text"		"Annoying"
+			"text"		"Alarm Off"
 		}
 		"NorthWest"
 		{
@@ -2885,18 +2885,18 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize DLC1_C6M3_SafeRoomConvo09b"
-			"text"		"Lucky"
+			"command"	"vocalize c1m4escapeEllisCheckSuccess"
+			"text"		"Escape"
 		}
 		"North"
 		{
-			"command"	"vocalize C2M3SafeIntro010" 
-			"text"		"Baby Blue"
+			"command"	"vocalize C1M2GunRoomDoorResponseGod"
+			"text"		"God"
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize c1m4escape"
-			"text"		"Escape"
+			"command"	"vocalize C2M3SafeIntro010" 
+			"text"		"Baby Blue"
 		}
 		"East"
 		{
@@ -2915,8 +2915,8 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize WorldC3M1FerryCrossingC04"
-			"text"		"Sounds Right"
+			"command"	"vocalize C1M4NearFinale03a"  
+			"text"		"Rescue Vibe"
 		}
 		"West"
 		{
@@ -2925,8 +2925,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize C1M2GunRoomDoorResponseGod"
-			"text"		"God"
+			"command"	"vocalize DLC1_C6M3_SafeRoomConvo09b"
+			"text"		"Lucky Girl"
 		}
 	}
 
@@ -2946,17 +2946,17 @@
 		"NorthEast"
 		{
 			"command"	"vocalize iMT_Turd"
-			"text"		"Turd (L)"
+			"text"		"Got Turd (L)"
 		}
 		"East"
 		{
-			"command"	"vocalize iMT_Monster"
-			"text"		"Monster (L)"
+			"command"	"vocalize C5M1_intro010"
+			"text"		"Monster"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize iMT_Wedding"
-			"text"		"Wedding (L)"
+			"command"	"vocalize iMT_NoSex"
+			"text"		"No Sex (L)"
 		}
 		"South"
 		{
@@ -2970,8 +2970,8 @@
 		}
 		"West"
 		{
-			"command"	"vocalize iMT_Aliens"
-			"text"		"Aliens (L)"
+			"command"	"vocalize C6M1Intro_24b"
+			"text"		"Aliens"
 		}
 		"NorthWest"
 		{
@@ -3059,8 +3059,8 @@
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize WorldC6M2_InSewer101c" 
-			"text"		"Need This"
+			"command"	"vocalize DLC1_C6M2_SafeRoomConvo06a"
+			"text"		"Boiled Nuts"
 		}
 		"South"
 		{
@@ -3069,13 +3069,13 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize _C2M2_Kiddie01" 
-			"text"		"5 Year Old"
+			"command"	"vocalize C1M1Crumbs"
+			"text"		"Crumbs"
 		}
 		"West"
 		{
-			"command"	"vocalize DLC1_C6M2_SafeRoomConvo07a" 
-			"text"		"Chance"
+			"command"	"vocalize _C2M2_LikeTaters"
+			"text"		"Taters"
 		}
 		"NorthWest"
 		{
@@ -3104,8 +3104,8 @@
 		}
 		"East"
 		{
-			"command"	"vocalize DLC1_C6M2_SafeRoomConvo11b"
-			"text"		"League"
+			"command"	"vocalize DLC1_C6M2_SafeRoomConvo07a" 
+			"text"		"Chance"
 		}
 		"SouthEast"
 		{
@@ -3119,8 +3119,8 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize DLC1_C6M2_SafeRoomConvo10b"
-			"text"		"Yeah Haha"
+			"command"	"vocalize DLC1_C6M2_SafeRoomConvo08a"
+			"text"		"Tease Ro"
 		}
 		"West"
 		{
@@ -3159,18 +3159,18 @@
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize C5M4JetPlanes" 
+			"command"	"vocalize c5m4jetplanes" 
 			"text"		"Shut Up Ellis"
 		}
 		"South"
 		{
 			"command"	"vocalize DLC1_C6M2_SafeRoomConvo01b"
-			"text"		"Hell"
+			"text"		"Go to Hell"
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize WorldC502SmellBath3"
-			"text"		"Messed Up"
+			"command"	"vocalize WorldC502Horse2" 
+			"text"		"Tasty Horse"
 		}
 		"West"
 		{
@@ -3179,8 +3179,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize C5M3SeeGraveyard01"
-			"text"		"Just Panic"
+			"command"	"vocalize C1M2SafeRoomc2"
+			"text"		"From Here"
 		}
 	}
 
@@ -3199,18 +3199,18 @@
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize DLC1_C6M2_SafeRoomConvo08a"
-			"text"		"Tease"
+			"command"	"vocalize C3M2SafeRoomb2"
+			"text"		"Swamp Disease"
 		}
 		"East"
 		{
-			"command"	"vocalize _C4M5_Intro02"
-			"text"		"Signal"
+			"command"	"vocalize C2M5_Button2Yell"
+			"text"		"Song"
 		}
 		"SouthEast"
 		{
 			"command"	"vocalize DLC1_C6M2_SafeRoomConvo10d" 
-			"text"		"Under"
+			"text"		"Under What"
 		}
 		"South"
 		{
@@ -3219,8 +3219,8 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize C3M2SafeRoomb2"
-			"text"		"Cesspool"
+			"command"	"vocalize DLC1_C6M2_SafeRoomConvo10b"
+			"text"		"Yeah Haha"
 		}
 		"West"
 		{
@@ -3230,7 +3230,7 @@
 		"NorthWest"
 		{
 			"command"	"vocalize _C2M1abandoned02"
-			"text"		"Theory"
+			"text"		"One Theory"
 		}
 	}
 
@@ -3244,23 +3244,23 @@
 		}
 		"North"
 		{
-			"command"	"vocalize _C2M2_LikeTaters"
-			"text"		"Taters"
+			"command"	"vocalize WorldC502BusStory2"
+			"text"		"Don't Have Time"
 		}
 		"NorthEast"
 		{
 			"command"	"vocalize C6M2_OpenGate1a"
-			"text"		"What did"
+			"text"		"What Did"
 		}
 		"East"
 		{
-			"command"	"vocalize C5M2Horse001"
-			"text"		"Nice Ellis"
+			"command"	"vocalize WorldC6M2_InSewer101c" 
+			"text"		"Need This"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize DLC1_C6M2_SafeRoomConvo06a"
-			"text"		"Boiled Nuts"
+			"command"	"vocalize WorldC6M2_AfterGate201a"
+			"text"		"No Ellis"
 		}
 		"South"
 		{
@@ -3269,18 +3269,18 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize C1M1Crumbs"
-			"text"		"Crumbs"
+			"command"	"vocalize WorldC3M1FerryCrossingM3"
+			"text"		"Yes Ellis"
 		}
 		"West"
 		{
-			"command"	"vocalize WorldC6M2_AfterGate201a"
-			"text"		"No Time"
+			"command"	"vocalize WorldC502SmellBath3"
+			"text"		"Messed Up"
 		}
 		"NorthWest"
 		{
 			"command"	"vocalize DLC1_C6M2_SafeRoomConvo02b"
-			"text"		"Leaving"
+			"text"		"Leaving You"
 		}
 	}
 
@@ -3295,22 +3295,22 @@
 		"North"
 		{
 			"command"	"vocalize _c2m3_water01"
-			"text"		"Don't Drink"
+			"text"		"Don't Drink It"
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize HistoricTour01a"
-			"text"		"Won't Be"
+			"command"	"vocalize C5M3SeeGraveyard01"
+			"text"		"Just Panic"
 		}
 		"East"
 		{
-			"command"	"vocalize C2M3SafeIntro012"
-			"text"		"Psh"
+			"command"	"vocalize _C2M2_ThisTall02"
+			"text"		"I'm Playing"
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize WorldC502Horse2" 
-			"text"		"Tasty Horse"
+			"command"	"vocalize DLC1_C6M2_SafeRoomConvo14f"
+			"text"		"Yeah No"
 		}
 		"South"
 		{
@@ -3319,18 +3319,18 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize WorldIntroC31b1"
-			"text"		"Friendly"
+			"command"	"vocalize Player.WhinyNick"
+			"text"		"Yeah Sure"
 		}
 		"West"
 		{
 			"command"	"vocalize C1M3AlarmOffa"
-			"text"		"Annoying"
+			"text"		"Alarm Off"
 		}
 		"NorthWest"
 		{
 			"command"	"vocalize C1M4NearFinale02a" 
-			"text"		"Screwed"
+			"text"		"We're Screwed"
 		}
 	}
 
@@ -3339,8 +3339,8 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize C2M3SafeIntro013"
-			"text"		"Close"
+			"command"	"vocalize C2M3SafeIntro012"
+			"text"		"Psh"
 		}
 		"North"
 		{
@@ -3359,13 +3359,13 @@
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize WorldC3M1FerryCrossingE03"
-			"text"		"Jesus Christ"
+			"command"	"vocalize C2M3SafeIntro013"
+			"text"		"Boundaries"
 		}
 		"South"
 		{
-			"command"	"vocalize DLC1_C6M3_SafeRoomConvo03b"
-			"text"		"Crawling"
+			"command"	"vocalize WorldC3M1FerryCrossingE03"
+			"text"		"Bad Enough"
 		}
 		"SouthWest"
 		{
@@ -3374,8 +3374,8 @@
 		}
 		"West"
 		{
-			"command"	"vocalize C2M3SafeIntro007"
-			"text"		"Cousins"
+			"command"	"vocalize DLC1_C6M3_SafeRoomConvo03b"
+			"text"		"Crawling"
 		}
 		"NorthWest"
 		{
@@ -3429,8 +3429,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize iMT_Feeling"
-			"text"		"Feeling (L)"
+			"command"	"vocalize iMT_NotCare"
+			"text"		"Don't Care (L)"
 		}
 	}
 
@@ -3449,13 +3449,13 @@
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize iMT_Attractive"
-			"text"		"Attractive (L)"
+			"command"	"vocalize iMT_Depressing"
+			"text"		"Depressing (L)"
 		}
 		"East"
 		{
-			"command"	"vocalize iMT_Depressing"
-			"text"		"Depressing (L)"
+			"command"	"vocalize iMT_Fish"
+			"text"		"Fish (L)"
 		}
 		"SouthEast"
 		{
@@ -3474,8 +3474,8 @@
 		}
 		"West"
 		{
-			"command"	"vocalize iMT_Fish"
-			"text"		"Fish (L)"
+			"command"	"vocalize iMT_Feeling"
+			"text"		"Feeling (L)"
 		}
 		"NorthWest"
 		{
@@ -3533,8 +3533,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize _C2M2_Kiddie01"
-			"text"		"Babysitting"
+			"command"	"vocalize WorldC6M2_InSewerLadder101a" 
+			"text"		"Hold On"
 		}
 	}
 
@@ -3543,8 +3543,8 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize WorldC6M2_InSewer202a"  
-			"text"		"Jesus"
+			"command"	"vocalize C6M1Intro_08a"
+			"text"		"Got It"
 		}
 		"North"
 		{
@@ -3552,14 +3552,14 @@
 			"text"		"Embarrass"
 		}
 		"NorthEast"
-		{
-			"command"	"vocalize C6M1Intro_04b" 
-			"text"		"Save Us" 
+		{ 
+			"command"	"vocalize DLC1_C6M2_SafeRoomConvo12d"
+			"text"		"Historical"
 		}
 		"East"
 		{
-			"command"	"vocalize DLC1_C6M2_SafeRoomConvo13d" 
-			"text"		"Positive"
+			"command"	"vocalize C6M1Intro_13b"
+			"text"		"Talk To"
 		}
 		"SouthEast"
 		{
@@ -3578,8 +3578,8 @@
 		}
 		"West"
 		{
-			"command"	"vocalize C6M1Intro_13b"
-			"text"		"Flirt"
+			"command"	"vocalize WorldC6M2_InSewer101a" 
+			"text"		"Face It"
 		}
 		"NorthWest"
 		{
@@ -3598,8 +3598,8 @@
 		}
 		"North"
 		{
-			"command"	"vocalize WorldC6M2_InSewer101a" 
-			"text"		"Face It"
+			"command"	"vocalize DLC1_C6M2_SafeRoomConvo13d" 
+			"text"		"Stay Positive"
 		}
 		"NorthEast"
 		{
@@ -3643,8 +3643,8 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize WeddingWitchDead02"
-			"text"		"Creeps"
+			"command"	"vocalize _c4m1Intro06"
+			"text"		"Jinx"
 		}
 		"North"
 		{
@@ -3654,7 +3654,7 @@
 		"NorthEast"
 		{
 			"command"	"vocalize WorldC6M1_WeddingWarn04a"
-			"text"		"Tuxedo"
+			"text"		"Tank Tuxedo"
 		}
 		"East"
 		{
@@ -3663,8 +3663,8 @@
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize WorldC6M1_PostWedding01a"
-			"text"		"No Ellis"
+			"command"	"vocalize C2M4PenSmell001"
+			"text"		"Smells Ribs"
 		}
 		"South"
 		{
@@ -3684,7 +3684,7 @@
 		"NorthWest"
 		{
 			"command"	"vocalize DLC1_C6M2_SafeRoomConvo09a"
-			"text"		"Dirt"
+			"text"		"Little Dirt"
 		}
 	}
 
@@ -3698,8 +3698,8 @@
 		}
 		"North"
 		{
-			"command"	"vocalize DLC1_C6M2_SafeRoomConvo12d"
-			"text"		"Historical"
+			"command"	"vocalize WorldC6M2_InSewer202a"  
+			"text"		"Jesus Ellis"
 		}
 		"NorthEast"
 		{
@@ -3713,13 +3713,13 @@
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize WorldC6M2_InSewerLadder101a" 
-			"text"		"Hold On"
+			"command"	"vocalize WorldC6M1_PostWedding01a"
+			"text"		"No Ellis"
 		}
 		"South"
 		{
 			"command"	"vocalize C2M5_PlanWorked"
-			"text"		"Saved"
+			"text"		"Saved Us"
 		}
 		"SouthWest"
 		{
@@ -3778,8 +3778,8 @@
 		}
 		"West"
 		{
-			"command"	"vocalize C2M4PenSmell001"
-			"text"		"Ribs"
+			"command"	"vocalize WorldC3M1FerryCrossingD02"
+			"text"		"Wisdom"
 		}
 		"NorthWest"
 		{
@@ -3793,8 +3793,8 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize WorldC3M1FerryCrossingG01"
-			"text"		"Valley"
+			"command"	"vocalize _C1M1_ElevatorHello2AliveExtra2"
+			"text"		"Encourage"
 		}
 		"North"
 		{
@@ -3823,8 +3823,8 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize DLC1_C6M2_SafeRoomConvo19b"
-			"text"		"Lose Weight"
+			"command"	"vocalize WorldC3M1FerryCrossingG01"
+			"text"		"Valley"
 		}
 		"West"
 		{
@@ -3833,8 +3833,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize WorldC3M1FerryCrossingD02"
-			"text"		"Wisdom"
+			"command"	"vocalize DLC1_C6M2_SafeRoomConvo19b"
+			"text"		"Lose Weight"
 		}
 	}
 
@@ -3873,8 +3873,8 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize iMT_CrazyMan"
-			"text"		"Crazy Man (L)"
+			"command"	"vocalize _C2M1_Fall02"
+			"text"		"Crazy Man"
 		}
 		"West"
 		{
@@ -3923,8 +3923,8 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize iMT_BadNews"
-			"text"		"Bad News (L)"
+			"command"	"vocalize c6m3_loss"
+			"text"		"Bad News"
 		}
 		"West"
 		{
@@ -3957,8 +3957,8 @@
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize DLC1_C6M2_SafeRoomConvo21b"
-			"text"		"Yeah No"
+			"command"	"vocalize _C2M2_Slide01"
+			"text"		"Why Hurry"
 		}
 		"East"
 		{
@@ -3988,7 +3988,7 @@
 		"NorthWest"
 		{
 			"command"	"vocalize C2M1Intro_402"
-			"text"		"Love You"
+			"text"		"Love You (S)"
 		}
 	}
 
@@ -4028,7 +4028,7 @@
 		"SouthWest"
 		{
 			"command"	"vocalize C6M1Intro_01a"
-			"text"		"Lower Bridge"
+			"text"		"Pretty Car"
 		}
 		"West"
 		{
@@ -4052,13 +4052,13 @@
 		}
 		"North"
 		{
-			"command"	"vocalize WorldIntroC31d2"
-			"text"		"Soft Crash"
+			"command"	"vocalize WorldIntroC31c1"
+			"text"		"Action Man"
 		}
 		"NorthEast"
 		{
 			"command"	"vocalize DLC1_C6M3_SafeRoomConvo03c"
-			"text"		"Turd"
+			"text"		"Got Turd"
 		}
 		"East"
 		{
@@ -4072,23 +4072,23 @@
 		}
 		"South"
 		{
-			"command"	"vocalize WorldIntroC31c1"
-			"text"		"Action Man"
+			"command"	"vocalize WorldIntroC31d2"
+			"text"		"Swamp Crash"
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize WorldC6M2_OnTourWalk102b"
-			"text"		"Picking Coach"
+			"command"	"vocalize WorldC502Horse3"
+			"text"		"Sick Man"
 		}
 		"West"
 		{
 			"command"	"vocalize C3M2SafeRoomb3"
-			"text"		"Point"
+			"text"		"Nick Point"
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize _C2M2_ThisTall02"
-			"text"		"Comedian"
+			"command"	"vocalize c6m3_loss2"
+			"text"		"Good Attitude"
 		}
 	}
 
@@ -4107,8 +4107,8 @@
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize _C4M4_FLOODED01"
-			"text"		"Atlantis"
+			"command"	"vocalize WorldC3M1FerryCrossingk3"
+			"text"		"Bathroom"
 		}
 		"East"
 		{
@@ -4132,8 +4132,8 @@
 		}
 		"West"
 		{
-			"command"	"vocalize WorldC3M1FerryCrossingk3"
-			"text"		"Bathroom"
+			"command"	"vocalize _C3M2Pirogue2"
+			"text"		"Pirogue"
 		}
 		"NorthWest"
 		{
@@ -4147,23 +4147,23 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize _C1M1_ElevatorHello03a" 
-			"text"		"El"
+			"command"	"vocalize C2M3SafeIntro010"
+			"text"		"No Love"
 		}
 		"North"
 		{
-			"command"	"vocalize C1M2SafeRoomc1"
-			"text"		"Savannah"
+			"command"	"vocalize C1M2TankInfo"
+			"text"		"What Is That"
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize Player.CoverMeC1R"
-			"text"		"I See"
+			"command"	"vocalize WorldC3M1FerryCrossingB01"
+			"text"		"Badass Tattoo"
 		}
 		"East"
 		{
-			"command"	"vocalize WorldSignC5AlarmWillSound3d"
-			"text"		"Get It"
+			"command"	"vocalize Player.CoverMeC1R"
+			"text"		"I See"
 		}
 		"SouthEast"
 		{
@@ -4177,18 +4177,18 @@
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize _c1m4startelevator3"
-			"text"		"Plan"
+			"command"	"vocalize WorldC3M1FerryCrossingM2"
+			"text"		"Coaster"
 		}
 		"West"
 		{
-			"command"	"vocalize DLC1_C6M2_SafeRoomConvo19e"
-			"text"		"Jog"
+			"command"	"vocalize WorldSignC5AlarmWillSound3d"
+			"text"		"Get It"
 		}
 		"NorthWest"
 		{
 			"command"	"vocalize DLC1_C6M2_SafeRoomConvo02a"
-			"text"		"Leaving"
+			"text"		"Leaving Car"
 		}
 	}
 
@@ -4197,8 +4197,8 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize c5m3Jets2" 
-			"text"		"Yell"
+			"command"	"vocalize C6M1Intro_01c"
+			"text"		"C'mon"
 		}
 		"North"
 		{
@@ -4207,8 +4207,8 @@
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize _C2M2_Slide01"
-			"text"		"Why Hurry"
+			"command"	"vocalize InfoRemC3M3Bodies2"
+			"text"		"Killed Them"
 		}
 		"East"
 		{
@@ -4217,8 +4217,8 @@
 		}
 		"SouthEast"
 		{
-			"command"	"vocalize WorldC502Horse3"
-			"text"		"Ride Horse"
+			"command"	"vocalize WorldC6M2_OnTourWalk102b"
+			"text"		"Picking Coach"
 		}
 		"South"
 		{
@@ -4232,13 +4232,13 @@
 		}
 		"West"
 		{
-			"command"	"vocalize C5M3Bodies02"
-			"text"		"People"
+			"command"	"vocalize _c2m3_cement01"
+			"text"		"Very Funny"
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize _C3M2Pirogue2"
-			"text"		"Pirogue"
+			"command"	"vocalize C5M3Bodies02"
+			"text"		"Shoot People"
 		}
 	}
 
@@ -4257,8 +4257,8 @@
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize c1m4escape"
-			"text"		"Escape"
+			"command"	"vocalize DLC1_C6M2_SafeRoomConvo21b"
+			"text"		"Horror Movies"
 		}
 		"East"
 		{
@@ -4287,8 +4287,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize WorldC3M1FerryCrossingB01"
-			"text"		"Badass"
+			"command"	"vocalize DLC1_C6M2_SafeRoomConvo19a"
+			"text"		"Boxing Movie"
 		}
 	}
 
@@ -4372,8 +4372,8 @@
 		}
 		"South"
 		{
-			"command"	"vocalize iMT_FeelHer"
-			"text"		"Feel Her (L)"
+			"command"	"vocalize iMT_ComingBaby"
+			"text"		"Coming Baby (L)"
 		}
 		"SouthWest"
 		{
@@ -4387,8 +4387,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize iMT_Attitude"
-			"text"		"Good Attitude (L)"
+			"command"	"vocalize iMT_FeelHer"
+			"text"		"Feel Her (L)"
 		}
 	}
 
