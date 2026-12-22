@@ -109,7 +109,7 @@ local Manager =
 	name = "iMT_PlayerBattleCryManager",
 	criteria =
 	[
-		[ "concept", "iMT_PlayerBattleCry" ], [ "who", "Manager" ]
+		[ "concept", "iMT_BattleCry" ], [ "who", "Manager" ]
 	],
 	responses =
 	[
