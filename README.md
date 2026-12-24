@@ -50,7 +50,7 @@ Some radial menus have voice lines that include an annotation, like **(L)** or *
 
 ## Help
 
-If you have any questions, send me an email (dcbooker1321@gmail.com) or leave a comment on my steam profile ([Deacon](https://steamcommunity.com/profiles/76561198877244938/)) and I'll do my best to answer them.
+If you have any questions, please email dcbooker1321@gmail.com or leave a comment on my Steam profile, [Deacon](https://steamcommunity.com/profiles/76561198877244938/).
 
 ## Credits
 
