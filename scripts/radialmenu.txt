@@ -822,13 +822,13 @@
 		}
 		"North"
 		{
-			"command"	"vocalize C6M1Intro_17c" 
-			"text"		"Good Luck"
+			"command"	"vocalize C6M1Intro_22b"
+			"text"		"That Feeling"
 		}
 		"NorthEast"
 		{
-			"command"	"vocalize C6M1Intro_03a"
-			"text"		"Wounded"
+			"command"	"vocalize WorldC6M3_ByBridge01"
+			"text"		"Hold Off"
 		}
 		"East"
 		{
@@ -842,8 +842,8 @@
 		}
 		"South"
 		{
-			"command"	"vocalize C6M1Intro_22b"
-			"text"		"That Feeling"
+			"command"	"vocalize C6M1Intro_17c" 
+			"text"		"Good Luck"
 		}
 		"SouthWest"
 		{
@@ -1033,7 +1033,7 @@
 		"East"
 		{
 			"command"	"vocalize c7m1_saferoom15a"
-			"text"		"Die"
+			"text"		"Let Die"
 		}
 		"SouthEast"
 		{
@@ -1053,7 +1053,7 @@
 		"West"
 		{
 			"command"	"vocalize ConceptBlock657"
-			"text"		"Louis"
+			"text"		"Heh Louis"
 		}
 		"NorthWest"
 		{
@@ -1067,8 +1067,8 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize HowitzerFiredResponse"
-			"text"		"Yeah"
+			"command"	"vocalize CrashCourseI01"
+			"text"		"Worth"
 		}
 		"North"
 		{
@@ -1488,7 +1488,7 @@
 		"East"
 		{
 			"command"	"vocalize CrashCourseR09"
-			"text"		"Die"
+			"text"		"Gonna Die"
 		}
 		"SouthEast"
 		{
@@ -1508,7 +1508,7 @@
 		"West"
 		{
 			"command"	"vocalize IntroCrashR06" 
-			"text"		"Plan"
+			"text"		"Complex Plan"
 		}
 		"NorthWest"
 		{
@@ -1977,8 +1977,8 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize C14M2PowerOutAgainSpeak"
-			"text"		"WTH"
+			"command"	"vocalize C14M1Intro1"
+			"text"		"Alive"
 		}
 		"North"
 		{
@@ -2038,7 +2038,7 @@
 		"NorthEast"
 		{
 			"command"	"vocalize iMT_IT"
-			"text"		"Miss I.T. (L)"
+			"text"		"Not Miss I.T. (L)"
 		}
 		"East"
 		{
@@ -3294,8 +3294,8 @@
 		}
 		"North"
 		{
-			"command"	"vocalize _c2m3_water01"
-			"text"		"Don't Drink It"
+			"command"	"vocalize C1M4NearFinale02a" 
+			"text"		"We're Screwed"
 		}
 		"NorthEast"
 		{
@@ -3329,8 +3329,8 @@
 		}
 		"NorthWest"
 		{
-			"command"	"vocalize C1M4NearFinale02a" 
-			"text"		"We're Screwed"
+			"command"	"vocalize C5M3OnBridge"
+			"text"		"On Bridge"
 		}
 	}
 
@@ -3593,8 +3593,8 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize C2M4JockeyEasterEgg" 
-			"text"		"N-O"
+			"command"	"vocalize _c4m1Intro06"
+			"text"		"Jinx"
 		}
 		"North"
 		{
@@ -3618,13 +3618,13 @@
 		}
 		"South"
 		{
-			"command"	"vocalize C6M1TakeSubMachineGun01"
-			"text"		"Nick Together"
+			"command"	"vocalize DLC1_C6M2_SafeRoomConvo01a"
+			"text"		"Bigger Problems"
 		}
 		"SouthWest"
 		{
-			"command"	"vocalize DLC1_C6M2_SafeRoomConvo01a"
-			"text"		"Bigger Problems"
+			"command"	"vocalize C6M1TakeSubMachineGun01"
+			"text"		"Get a Grip"
 		}
 		"West"
 		{
@@ -3643,8 +3643,8 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize _c4m1Intro06"
-			"text"		"Jinx"
+			"command"	"vocalize C2M4JockeyEasterEgg" 
+			"text"		"N-O"
 		}
 		"North"
 		{
