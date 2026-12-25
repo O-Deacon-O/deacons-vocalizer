@@ -113,8 +113,8 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize PlayerLook" 
-			"text"		"P-Look"
+			"command"	"vocalize PlayerDeath"
+			"text"		"Scream"
 		}
 		"North"
 		{
@@ -148,8 +148,8 @@
 		}
 		"West"
 		{
-			"command"	"vocalize PlayerDeath"
-			"text"		"Scream"
+			"command"	"vocalize RevivedByDefibrillator"
+			"text"		"Gasp"
 		}
 		"NorthWest"
 		{
@@ -363,8 +363,8 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize RevivedByDefibrillator"
-			"text"		"Gasp"
+			"command"	"vocalize PlayerLedgeSave"
+			"text"		"Save"
 		}
 		"North"
 		{
@@ -513,13 +513,13 @@
 	{
 		"Center"
 		{
-			"command"	"vocalize iMT_PlayerAnswerReady" 
-			"text"		"Ready (L)"
+			"command"	"vocalize PlayerLook" 
+			"text"		"P-Look"
 		}
 		"North"
 		{
-			"command"	"vocalize PlayerStayTogether" 
-			"text"		"Stay Together"
+			"command"	"vocalize iMT_PlayerAnswerReady" 
+			"text"		"I'm Ready (L)"
 		}
 		"NorthEast"
 		{
@@ -1998,7 +1998,7 @@
 		"SouthEast"
 		{
 			"command"	"vocalize IntroCrashR15"
-			"text"		"No"
+			"text"		"Noo0o"
 		}
 		"South"
 		{
@@ -2008,7 +2008,7 @@
 		"SouthWest"
 		{
 			"command"	"vocalize ResponseWeCanStill"
-			"text"		"Yes"
+			"text"		"Damn Right"
 		}
 		"West"
 		{
